@@ -1,5 +1,15 @@
 # Changelog
 
+## [1.10.0] — 2026-12-10
+
+- Add confirmed audit content through Tau 45.0.1, including June omissions and construction collections.
+- Support rank-5 Magus Phase, stable IDs for the eight Tethyan pieces, and independent relic eras.
+- Preserve renamed collection keys, shared Sirius & Orion Mastery/Lens, imported backups and custom progress; retain pre-update browser state for recovery.
+- Add confirmed Honoria, tasks, vendor notes and dated reward availability. Unverified inventories and MK IV bonus maxima remain excluded.
+- Correct shared text contrast and accessible search naming; retain readable completed Honoria and tasks.
+- See `docs/content-update-2026-12-10.md` for sources, scope and migration details.
+
+
 ## [1.9.0] — 2026-06-19
 
 ### Content

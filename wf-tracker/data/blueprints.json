@@ -1515,6 +1515,60 @@
         "name": "Spinnerex String",
         "isOld": false
       }
+    ],
+    "Melica": [
+      {
+        "name": "Narin",
+        "isOld": false
+      },
+      {
+        "name": "Narin Neuroptics",
+        "isOld": false
+      },
+      {
+        "name": "Narin Chassis",
+        "isOld": false
+      },
+      {
+        "name": "Narin Systems",
+        "isOld": false
+      },
+      {
+        "name": "Nunchasa",
+        "isOld": false
+      },
+      {
+        "name": "Nunchasa Upper Limb",
+        "isOld": false
+      },
+      {
+        "name": "Nunchasa String",
+        "isOld": false
+      },
+      {
+        "name": "Nunchasa Grip",
+        "isOld": false
+      },
+      {
+        "name": "Nunchasa Lower Limb",
+        "isOld": false
+      },
+      {
+        "name": "Aksondol",
+        "isOld": false
+      },
+      {
+        "name": "Aksondol Barrel",
+        "isOld": false
+      },
+      {
+        "name": "Aksondol Receiver",
+        "isOld": false
+      },
+      {
+        "name": "Aksondol Link",
+        "isOld": false
+      }
     ]
   },
   "1999.0": {
@@ -5950,6 +6004,70 @@
       {
         "name": "Zylok prime",
         "isOld": false
+      },
+      {
+        "name": "Styanax Prime",
+        "isOld": false
+      },
+      {
+        "name": "Styanax Prime Neuroptics",
+        "isOld": false
+      },
+      {
+        "name": "Styanax Prime Chassis",
+        "isOld": false
+      },
+      {
+        "name": "Styanax Prime Systems",
+        "isOld": false
+      },
+      {
+        "name": "Citrine Prime",
+        "isOld": false
+      },
+      {
+        "name": "Citrine Prime Neuroptics",
+        "isOld": false
+      },
+      {
+        "name": "Citrine Prime Chassis",
+        "isOld": false
+      },
+      {
+        "name": "Citrine Prime Systems",
+        "isOld": false
+      },
+      {
+        "name": "Steflos Prime",
+        "isOld": false
+      },
+      {
+        "name": "Corufell Prime",
+        "isOld": false
+      },
+      {
+        "name": "Kullervo Prime",
+        "isOld": false
+      },
+      {
+        "name": "Kullervo Prime Neuroptics",
+        "isOld": false
+      },
+      {
+        "name": "Kullervo Prime Chassis",
+        "isOld": false
+      },
+      {
+        "name": "Kullervo Prime Systems",
+        "isOld": false
+      },
+      {
+        "name": "Rauta Prime",
+        "isOld": false
+      },
+      {
+        "name": "Vitrica Prime",
+        "isOld": false
       }
     ]
   },
@@ -6097,6 +6215,166 @@
       },
       {
         "name": "Undermind Whispers Cave Art",
+        "isOld": false
+      }
+    ]
+  },
+  "Pontis Tower": {
+    "Ryoku": [
+      {
+        "name": "Sirius & Orion",
+        "isOld": false
+      },
+      {
+        "name": "Sirius & Orion Neuroptics",
+        "isOld": false
+      },
+      {
+        "name": "Sirius & Orion Systems",
+        "isOld": false
+      },
+      {
+        "name": "Sirius & Orion Chassis",
+        "isOld": false
+      },
+      {
+        "name": "Pride",
+        "isOld": false
+      },
+      {
+        "name": "Pride Handle",
+        "isOld": false
+      },
+      {
+        "name": "Pride Blade",
+        "isOld": false
+      },
+      {
+        "name": "Wrath",
+        "isOld": false
+      },
+      {
+        "name": "Wrath Blade",
+        "isOld": false
+      },
+      {
+        "name": "Wrath Handle",
+        "isOld": false
+      },
+      {
+        "name": "Hunhow's Trinket",
+        "isOld": false
+      },
+      {
+        "name": "Jade's Victory Syandana",
+        "isOld": false
+      }
+    ]
+  },
+  "Tau": {
+    "Takkatamma": [
+      {
+        "name": "Brysko",
+        "isOld": false
+      },
+      {
+        "name": "Brysko Neuroptics",
+        "isOld": false
+      },
+      {
+        "name": "Brysko Chassis",
+        "isOld": false
+      },
+      {
+        "name": "Brysko Systems",
+        "isOld": false
+      }
+    ],
+    "Vyathan": [
+      {
+        "name": "Dabormu",
+        "isOld": false
+      },
+      {
+        "name": "Dabormu Handle",
+        "isOld": false
+      },
+      {
+        "name": "Dabormu Blade",
+        "isOld": false
+      },
+      {
+        "name": "Rain & Shine",
+        "isOld": false
+      },
+      {
+        "name": "Rain & Shine Right Gauntlet",
+        "isOld": false
+      },
+      {
+        "name": "Rain & Shine Left Gauntlet",
+        "isOld": false
+      },
+      {
+        "name": "Vondar",
+        "isOld": false
+      },
+      {
+        "name": "Vondar Barrel",
+        "isOld": false
+      },
+      {
+        "name": "Vondar Receiver",
+        "isOld": false
+      },
+      {
+        "name": "Vondar Stock",
+        "isOld": false
+      }
+    ],
+    "Chief Neressh": [
+      {
+        "name": "Kigah Signa",
+        "isOld": false
+      },
+      {
+        "name": "Sump Signa",
+        "isOld": false
+      },
+      {
+        "name": "Sump Warbanner Syandana",
+        "isOld": false
+      },
+      {
+        "name": "Sump Shawl Syandana",
+        "isOld": false
+      },
+      {
+        "name": "Skaut Prime Skin",
+        "isOld": false
+      },
+      {
+        "name": "Sclera Tint Eyedrops",
+        "isOld": false
+      }
+    ]
+  },
+  "Nightwave": {
+    "Cred Offerings": [
+      {
+        "name": "Nightwave",
+        "isOld": false
+      },
+      {
+        "name": "Nightwave Fuselage",
+        "isOld": false
+      },
+      {
+        "name": "Nightwave Engines",
+        "isOld": false
+      },
+      {
+        "name": "Nightwave Avionics",
         "isOld": false
       }
     ]

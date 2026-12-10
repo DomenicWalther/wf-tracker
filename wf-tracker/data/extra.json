@@ -317,7 +317,6 @@
     "From out of the sun",
     "Riven Limit (180)",
     "Lich Capture Limit (150)",
-    "Max Loadout slots (20 purchased)",
     "Lancer",
     "Anti Moa",
     "Arid Eviscerator",
@@ -486,6 +485,49 @@
     "Unlocked Elite Deep Archimeda",
     "Unlocked Elite Temporal Archimedea",
     "Max MR Currently?",
-    "Completed Current Kim Chats"
+    "Completed Current Kim Chats",
+    "Fornax Alliance",
+    "Cleaving Glaive"
+  ],
+  "RAILJACK CREW": [
+    "Vena",
+    "Ryoku",
+    "Latrox Une",
+    "Jarka Lar"
+  ],
+  "PERMANENT PROGRESSION": [
+    "Fables & Frontiers: Running Late"
+  ],
+  "TAU COMPLETION": [
+    "Fornax — Normal Star Chart",
+    "Perita — Normal Star Chart",
+    "Fornax — Steel Path Star Chart",
+    "Perita — Steel Path Star Chart",
+    "Scandal at the Lastbloom",
+    "The Hauler's Debt",
+    "The First Block"
+  ],
+  "FORNAX ANTE": [
+    "Lastbloom Lounge — Ante 1",
+    "Lastbloom Lounge — Ante 2",
+    "Lastbloom Lounge — Ante 3",
+    "Lastbloom Lounge — Ante 4",
+    "Lastbloom Lounge — Ante 5",
+    "Lastbloom Lounge — Final Upgrade",
+    "Manifold 90-BF — Ante 1",
+    "Manifold 90-BF — Ante 2",
+    "Manifold 90-BF — Ante 3",
+    "Manifold 90-BF — Ante 4",
+    "Manifold 90-BF — Ante 5",
+    "Manifold 90-BF — Final Upgrade",
+    "Elder Rustgarden — Ante 1",
+    "Elder Rustgarden — Ante 2",
+    "Elder Rustgarden — Ante 3",
+    "Elder Rustgarden — Ante 4",
+    "Elder Rustgarden — Ante 5",
+    "Elder Rustgarden — Final Upgrade"
+  ],
+  "ACCOUNT CAPACITY": [
+    "Max Loadout slots (36 purchased)"
   ]
 }

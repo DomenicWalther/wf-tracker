@@ -10,12 +10,12 @@
     {
       "house": "Lavan",
       "component": "Engines MK III",
-      "bonus": "Gain 20% Top Speed while shields are depleted"
+      "bonus": "Gain 50% Top Speed while shields are depleted"
     },
     {
       "house": "Lavan",
       "component": "Engines MK III",
-      "bonus": "Tenno gain 500 overshields after being launched from the Slingshot"
+      "bonus": "Tenno gain 1200 overshields after being launched from the Slingshot"
     },
     {
       "house": "Lavan",
@@ -30,12 +30,12 @@
     {
       "house": "Lavan",
       "component": "Reactor MK III",
-      "bonus": "Tenno gain 50% Damage increase for 5s after being launched from the Slingshot"
+      "bonus": "Tenno gain 50% Damage increase for 20s after being launched from the Slingshot"
     },
     {
       "house": "Lavan",
       "component": "Shield Array MK III",
-      "bonus": "Gain 1000% of Energy consumed using Battle Mods is converted to Shields"
+      "bonus": "Gain 1500% of Energy consumed using Battle Mods is converted to Shields"
     },
     {
       "house": "Lavan",
@@ -65,12 +65,12 @@
     {
       "house": "Vidar",
       "component": "Engines MK III",
-      "bonus": "Gain 50% boost speed while shield depleted"
+      "bonus": "Gain 100% boost speed while shield depleted"
     },
     {
       "house": "Vidar",
       "component": "Engines MK III",
-      "bonus": "Intruders on the Railjack will have their Armor reduced by 10%"
+      "bonus": "Intruders on the Railjack will have their Armor reduced by 50%"
     },
     {
       "house": "Vidar",
@@ -85,7 +85,7 @@
     {
       "house": "Vidar",
       "component": "Reactor MK III",
-      "bonus": "Tenno gain 50% Speed Boost for 5s when deploying their Archwing"
+      "bonus": "Tenno gain 50% Speed Boost for 20s when deploying their Archwing"
     },
     {
       "house": "Vidar",
@@ -100,45 +100,45 @@
     {
       "house": "Vidar",
       "component": "Shield Array MK III",
-      "bonus": "Every 10s, shields apply an Electrical proc to all enemies within 50m"
+      "bonus": "Every 10s, shields apply an Electrical proc to all enemies within 100m"
     },
     {
-      "house": "Zekti",
+      "house": "Zetki",
       "component": "Engines MK III",
       "bonus": "Shields regenerate 50% faster when Railjack is stationary"
     },
     {
-      "house": "Zekti",
+      "house": "Zetki",
       "component": "Engines MK III",
-      "bonus": "Tenno gain 20% weapon damage onboard Railjack"
+      "bonus": "Tenno gain 50% weapon damage onboard Railjack"
     },
     {
-      "house": "Zekti",
+      "house": "Zetki",
       "component": "Plating MK III",
       "bonus": "None"
     },
     {
-      "house": "Zekti",
+      "house": "Zetki",
       "component": "Reactor MK III",
       "bonus": "50% chance that an Electric Hazard will repair automatically after 5s"
     },
     {
-      "house": "Zekti",
+      "house": "Zetki",
       "component": "Reactor MK III",
       "bonus": "50% chance that a Fire Hazard will repair automatically after 5s"
     },
     {
-      "house": "Zekti",
+      "house": "Zetki",
       "component": "Reactor MK III",
       "bonus": "50% chance that an Ice Hazard will repair automatically after 5s"
     },
     {
-      "house": "Zekti",
+      "house": "Zetki",
       "component": "Shield Array MK III",
-      "bonus": "Gain 25% Railjack damage while shield depleted"
+      "bonus": "Gain 100% Railjack damage while shield depleted"
     },
     {
-      "house": "Zekti",
+      "house": "Zetki",
       "component": "Shield Array MK III",
       "bonus": "Tenno gain 10% shields onboard Railjack"
     },
@@ -298,47 +298,47 @@
       "bonus": "60% Electricity Damage"
     },
     {
-      "house": "Zekti",
+      "house": "Zetki",
       "component": "Apoc MK III",
       "bonus": "60% Fire Rate"
     },
     {
-      "house": "Zekti",
+      "house": "Zetki",
       "component": "Carcinnox MK III",
       "bonus": "60% Fire Rate"
     },
     {
-      "house": "Zekti",
+      "house": "Zetki",
       "component": "Cryophon MK III",
       "bonus": "60% Fire Rate"
     },
     {
-      "house": "Zekti",
+      "house": "Zetki",
       "component": "Glazio MK III",
       "bonus": "60% Fire Rate"
     },
     {
-      "house": "Zekti",
+      "house": "Zetki",
       "component": "Laith MK III",
       "bonus": "60% Fire Rate"
     },
     {
-      "house": "Zekti",
+      "house": "Zetki",
       "component": "Photor MK III",
       "bonus": "60% Heat Damage"
     },
     {
-      "house": "Zekti",
+      "house": "Zetki",
       "component": "Pulsar MK III",
       "bonus": "60% Fire Rate"
     },
     {
-      "house": "Zekti",
+      "house": "Zetki",
       "component": "Talyn MK III",
       "bonus": "60% Fire Rate"
     },
     {
-      "house": "Zekti",
+      "house": "Zetki",
       "component": "Vort MK III",
       "bonus": "60% Fire Rate"
     },
@@ -386,6 +386,114 @@
       "house": "Endurance",
       "component": "Elite",
       "bonus": "Killing an enemy heals all nearby allies by 500 over 10 seconds"
+    },
+    {
+      "house": "Lavan",
+      "component": "Vort MK IV"
+    },
+    {
+      "house": "Vidar",
+      "component": "Vort MK IV"
+    },
+    {
+      "house": "Zetki",
+      "component": "Vort MK IV"
+    },
+    {
+      "house": "Lavan",
+      "component": "Glazio MK IV"
+    },
+    {
+      "house": "Vidar",
+      "component": "Glazio MK IV"
+    },
+    {
+      "house": "Zetki",
+      "component": "Glazio MK IV"
+    },
+    {
+      "house": "Lavan",
+      "component": "Photor MK IV"
+    },
+    {
+      "house": "Vidar",
+      "component": "Photor MK IV"
+    },
+    {
+      "house": "Zetki",
+      "component": "Photor MK IV"
+    },
+    {
+      "house": "Lavan",
+      "component": "Cryophon MK IV"
+    },
+    {
+      "house": "Lavan",
+      "component": "Carcinnox MK IV"
+    },
+    {
+      "house": "Vidar",
+      "component": "Cryophon MK IV"
+    },
+    {
+      "house": "Vidar",
+      "component": "Carcinnox MK IV"
+    },
+    {
+      "house": "Zetki",
+      "component": "Cryophon MK IV"
+    },
+    {
+      "house": "Zetki",
+      "component": "Carcinnox MK IV"
+    },
+    {
+      "house": "Lavan",
+      "component": "Talyn MK IV"
+    },
+    {
+      "house": "Vidar",
+      "component": "Talyn MK IV"
+    },
+    {
+      "house": "Zetki",
+      "component": "Talyn MK IV"
+    },
+    {
+      "house": "Lavan",
+      "component": "Pulsar MK IV"
+    },
+    {
+      "house": "Vidar",
+      "component": "Pulsar MK IV"
+    },
+    {
+      "house": "Zetki",
+      "component": "Pulsar MK IV"
+    },
+    {
+      "house": "Lavan",
+      "component": "Apoc MK IV"
+    },
+    {
+      "house": "Vidar",
+      "component": "Apoc MK IV"
+    },
+    {
+      "house": "Zetki",
+      "component": "Apoc MK IV"
+    },
+    {
+      "house": "Lavan",
+      "component": "Laith MK IV"
+    },
+    {
+      "house": "Vidar",
+      "component": "Laith MK IV"
+    },
+    {
+      "house": "Zetki",
+      "component": "Laith MK IV"
     }
   ]
 }

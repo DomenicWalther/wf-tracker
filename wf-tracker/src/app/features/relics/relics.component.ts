@@ -1,3 +1,4 @@
+import { relicKeyFromLabel as relicKey } from '../../core/utils/relic-key';
 import { Component, inject, computed, effect, ChangeDetectionStrategy } from '@angular/core';
 import { TrackerService } from '../../core/services/tracker.service';
 import { DataService } from '../../core/services/data.service';
@@ -23,11 +24,6 @@ interface RelicGroup {
   name: string;
   columns: TrackerColumn[];
   rows: TrackerRow[];
-}
-
-/** Storage key for one relic cell. */
-function relicKey(name: string, colKey: string): string {
-  return colKey === 'owned' ? `relic:${name}` : `relic:${name}:${colKey}`;
 }
 
 @Component({
@@ -80,7 +76,7 @@ export class RelicsComponent {
     return Object.entries(raw).map(([tier, items]) => ({
       name: tier,
       columns,
-      rows: (items as string[]).map((name): TrackerRow => ({ name })),
+      rows: (items as string[]).map((name): TrackerRow => ({ name: `${tier} ${name}` })),
     }));
   });
 

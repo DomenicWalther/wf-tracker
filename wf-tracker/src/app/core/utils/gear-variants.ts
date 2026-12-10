@@ -117,10 +117,12 @@ export function countGearSection(
   itemNames: string[],
   upgradeColKeys: string[],
   isChecked: (name: string, colKey: string) => boolean,
+  hasMastery: (name: string) => boolean = () => true,
 ): { completed: number; total: number } {
   let total = 0, completed = 0;
   for (const family of buildGearFamilies(itemNames)) {
     for (const member of family.members) {
+      if (!hasMastery(member)) continue;
       total++;
       if (isChecked(member, 'mastery')) completed++;
     }

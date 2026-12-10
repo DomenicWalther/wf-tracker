@@ -3,6 +3,8 @@
 export interface GearItem {
   name: string;
   isFounderOnly?: boolean;
+  /** False for ability equipment without independent mastery tracking. */
+  mastery?: boolean;
   /** If set, this row represents two frames sharing some columns. */
   dualNames?: [string, string];
   /** Column keys that are shared (single checkbox) between both frames. */
@@ -50,8 +52,11 @@ export interface VersionLogEntry {
 export interface RailjackComponent {
   house: string;
   component: string;
-  bonus: string;
+  /** Omitted when ownership is verified but bonus maxima are unpublished. */
+  bonus?: string;
 }
+
+export type CollectionEntry = string | { id: string; name: string; detail?: string };
 
 export interface TrackerData {
   quests: string[];
@@ -69,7 +74,7 @@ export interface TrackerData {
   cosmetics: Record<string, Record<string, string[]>>;
   collectable: Record<string, string[]>;
   accolade: Record<string, string[]>;
-  decorations: Record<string, string[]>;
+  decorations: Record<string, CollectionEntry[]>;
   codex: Record<string, string[]>;
   market: Record<string, string[]>;
   extra: Record<string, string[]>;
@@ -102,6 +107,8 @@ export type ChecklistGroupView = ChecklistGroup;
 // ─── Tracker state types ──────────────────────────────────────────────────────
 
 export interface TrackerState {
+  /** Version of the idempotent collection-key migration; old backups omit it. */
+  contentVersion?: number;
   checkboxes: Record<string, boolean>;
   numberValues: Record<string, number>;
   textValues: Record<string, string>;

@@ -1,3 +1,4 @@
+import { CONTENT_VERSION, migrateContentState, migrateLegacyArcaneKeys } from '../utils/content-migration';
 import { Injectable, signal, computed, effect, untracked, inject } from '@angular/core';
 import {
   TrackerState, TrackerSettings, SectionToggles, PersonalGoal, TodoItem,
@@ -34,14 +35,9 @@ export class TrackerService {
   readonly bigGoalsSeeded = computed(() => this.state().bigGoalsSeeded);
 
   constructor() {
-    // One-time recovery: arcane checkboxes used to be stored groupless as
-    // `arcane:<name>`; they're now `arcane:<group>:<name>`. Remap any surviving
-    // old keys once the data (which maps arcane → group) is available, so
-    // previously-tracked arcanes aren't silently lost. Runs once per load and
-    // is a no-op when there's nothing legacy to migrate.
     effect(() => {
       const d = this.data();
-      if (d?.arcanes) untracked(() => this.migrateArcaneKeys(d.arcanes));
+      if (d?.arcanes) untracked(() => this.applyArcaneMigration(d.arcanes));
     });
   }
 
@@ -209,50 +205,10 @@ export class TrackerService {
 
   // ─── Legacy data migration ────────────────────────────────────────────────────
 
-  /**
-   * Remaps legacy groupless arcane keys (`arcane:<name>[:suffix]`) onto the
-   * current group-scoped scheme (`arcane:<group>:<name>[:suffix]`).
-   *
-   * A key is legacy when its 2nd `:`-segment is NOT a known arcane group, e.g.
-   * `arcane:Energize` / `arcane:Energize:maxed`. Names that live in more than
-   * one group (Deadhead, Dexterity, Merciless) are copied to every group so the
-   * prior shared-checkbox state is preserved. Idempotent and a no-op once there
-   * are no legacy keys left.
-   */
-  private migrateArcaneKeys(arcanes: Record<string, string[]>): void {
-    const groupKeys = new Set(Object.keys(arcanes));
-    const nameToGroups = new Map<string, string[]>();
-    for (const [group, names] of Object.entries(arcanes)) {
-      for (const name of names) {
-        const list = nameToGroups.get(name) ?? [];
-        list.push(group);
-        nameToGroups.set(name, list);
-      }
-    }
-
-    const checkboxes = this.state().checkboxes;
-    const legacyKeys = Object.keys(checkboxes).filter(k => {
-      if (!k.startsWith('arcane:')) return false;
-      const parts = k.split(':');
-      return parts.length >= 2 && !groupKeys.has(parts[1]);
-    });
-    if (legacyKeys.length === 0) return;
-
-    this.updateState(s => {
-      const next = { ...s.checkboxes };
-      for (const key of legacyKeys) {
-        const value = next[key];
-        const parts = key.split(':');           // ['arcane', name, ...suffix]
-        const name = parts[1];
-        const suffix = parts.slice(2).join(':'); // '', 'maxed', 'r1'…
-        for (const group of nameToGroups.get(name) ?? []) {
-          const newKey = suffix ? `arcane:${group}:${name}:${suffix}` : `arcane:${group}:${name}`;
-          next[newKey] = next[newKey] || value; // never downgrade an already-checked key
-        }
-        delete next[key];
-      }
-      return { ...s, checkboxes: next };
-    });
+  private applyArcaneMigration(arcanes: Record<string, string[]>): void {
+    const current = this.state();
+    const next = migrateLegacyArcaneKeys(current, arcanes);
+    if (next !== current) this.updateState(() => next);
   }
 
   // ─── Internal state helpers ───────────────────────────────────────────────────
@@ -273,7 +229,21 @@ export class TrackerService {
   private loadState(): TrackerState {
     try {
       const raw = localStorage.getItem(STORAGE_KEY);
-      if (raw) return this.mergeWithDefaults(JSON.parse(raw));
+      if (raw) {
+        const parsed = JSON.parse(raw) as Partial<TrackerState>;
+        if ((parsed.contentVersion ?? 0) < CONTENT_VERSION) {
+          try {
+            const backupKey = STORAGE_KEY + '-before-20261210';
+            if (localStorage.getItem(backupKey) === null) localStorage.setItem(backupKey, raw);
+          } catch (e) {
+            // A full/disabled storage area must not erase a valid loaded state.
+            console.warn('Could not retain the pre-update backup', e);
+          }
+        }
+        const merged = this.mergeWithDefaults(parsed);
+        if (parsed.contentVersion !== merged.contentVersion) this.saveState(merged);
+        return merged;
+      }
     } catch (e) {
       console.warn('Failed to load state from localStorage', e);
     }
@@ -282,6 +252,7 @@ export class TrackerService {
 
   private defaultState(): TrackerState {
     return {
+      contentVersion: CONTENT_VERSION,
       checkboxes: {},
       numberValues: {},
       textValues: {},
@@ -298,7 +269,8 @@ export class TrackerService {
     const defaults = this.defaultState();
     const ps: Partial<TrackerSettings> = partial.settings ?? {};
     const ds = defaults.settings;
-    return {
+    const merged: TrackerState = {
+      contentVersion: partial.contentVersion,
       checkboxes: partial.checkboxes ?? {},
       numberValues: partial.numberValues ?? {},
       textValues: partial.textValues ?? {},
@@ -326,5 +298,8 @@ export class TrackerService {
       bigGoals: partial.bigGoals ?? [],
       bigGoalsSeeded: partial.bigGoalsSeeded ?? (partial.bigGoals?.length ?? 0) > 0
     };
+    const migrated = migrateContentState(merged);
+    const arcanes = this.data()?.arcanes;
+    return arcanes ? migrateLegacyArcaneKeys(migrated, arcanes) : migrated;
   }
 }

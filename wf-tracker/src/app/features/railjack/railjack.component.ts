@@ -1,5 +1,6 @@
+import { railjackKey } from '../../core/utils/railjack-key';
 import { Component, computed, ChangeDetectionStrategy } from '@angular/core';
-import { TrackerData, ChecklistGroup } from '../../core/models/tracker.models';
+import { TrackerData, ChecklistGroup, ChecklistItem } from '../../core/models/tracker.models';
 import { ChecklistPageComponent } from '../../shared/components/checklist-page/checklist-page.component';
 import { ChecklistPageBase } from '../../core/base/checklist-page.base';
 
@@ -43,15 +44,16 @@ export class RailjackComponent extends ChecklistPageBase {
 
     if (rj.components) {
       const partHoarder = this.tracker.settings().railjack.partHoarder;
-      const byHouse: Record<string, { key: string; label: string; checked: boolean }[]> = {};
+      const byHouse: Record<string, ChecklistItem[]> = {};
       const seen = new Set<string>();
       for (const c of rj.components) {
         if (!byHouse[c.house]) byHouse[c.house] = [];
         if (partHoarder) {
           byHouse[c.house].push({
-            key: 'rj:comp:' + c.house + ':' + c.component + ':' + c.bonus,
+            key: railjackKey(c, true),
             label: c.component + (c.bonus && c.bonus !== 'None' ? ' — ' + c.bonus : ''),
-            checked: this.tracker.isChecked('rj:comp:' + c.house + ':' + c.component + ':' + c.bonus),
+            checked: this.tracker.isChecked(railjackKey(c, true)),
+            tag: c.bonus === undefined ? 'Ownership only' : undefined,
           });
         } else {
           const dedupeKey = c.house + ':' + c.component;

@@ -1,3 +1,4 @@
+import { arcaneColumnKeys, arcaneMaxRank } from '../../core/config/arcane-ranks';
 import { Component, inject, computed, effect, ChangeDetectionStrategy } from '@angular/core';
 import { toSignal } from '@angular/core/rxjs-interop';
 import { FormControl, ReactiveFormsModule } from '@angular/forms';
@@ -10,30 +11,6 @@ import { titleCase } from '../../core/utils/checklist.utils';
 import { arcaneKey } from '../../core/utils/section-progress';
 import { gridProgress } from '../../core/utils/grid-progress';
 import { createToggleSet } from '../../core/utils/toggle-set';
-
-/** Groups whose arcanes max at rank 3 (need 4 copies), not rank 5. */
-export const LIMITED_ARCANE_GROUPS = new Set(['operator', 'amp', 'kitgun', 'zaw']);
-
-const STANDARD_COLUMNS: TrackerColumn[] = [
-  { key: 'owned', label: 'Owned' },
-  { key: 'maxed', label: 'Maxed' },
-];
-
-const STANDARD_PSYCHO_COLUMNS: TrackerColumn[] = [
-  { key: 'owned', label: 'Owned' },
-  { key: 'r1', label: 'Rank 1' },
-  { key: 'r2', label: 'Rank 2' },
-  { key: 'r3', label: 'Rank 3' },
-  { key: 'r4', label: 'Rank 4' },
-  { key: 'maxed', label: 'Maxed' },
-];
-
-const LIMITED_PSYCHO_COLUMNS: TrackerColumn[] = [
-  { key: 'owned', label: 'Owned' },
-  { key: 'r1', label: 'Rank 1' },
-  { key: 'r2', label: 'Rank 2' },
-  { key: 'maxed', label: 'Maxed' },
-];
 
 interface ArcaneGroup {
   name: string;
@@ -110,19 +87,25 @@ export class ArcanesComponent {
     const raw = this.data()?.arcanes;
     if (!raw) return [];
     const psycho = this.tracker.settings().arcane.psycho;
-    return Object.entries(raw).map(([groupKey, items]) => {
-      const limited = LIMITED_ARCANE_GROUPS.has(groupKey);
-      const columns = psycho
-        ? (limited ? LIMITED_PSYCHO_COLUMNS : STANDARD_PSYCHO_COLUMNS)
-        : STANDARD_COLUMNS;
-      return {
-        name: titleCase(groupKey),
+    return Object.entries(raw).flatMap(([groupKey, items]) => {
+      const ranks = new Map<number, string[]>();
+      for (const name of items) {
+        const rank = psycho ? arcaneMaxRank(groupKey, name) : 0;
+        const names = ranks.get(rank) ?? [];
+        names.push(name);
+        ranks.set(rank, names);
+      }
+      return [...ranks].map(([rank, names]) => ({
+        name: titleCase(groupKey) + (ranks.size > 1 ? ` (Rank ${rank})` : ''),
         groupKey,
-        columns,
-        rows: items.map((name): TrackerRow => ({ name })),
+        columns: arcaneColumnKeys(rank, psycho).map(key => ({
+          key,
+          label: key === 'owned' ? 'Owned' : key === 'maxed' ? 'Maxed' : `Rank ${key.slice(1)}`,
+        })),
+        rows: names.map((name): TrackerRow => ({ name })),
         checkedFn: (rowName: string, colKey: string) =>
           this.tracker.isChecked(arcaneKey(groupKey, rowName, colKey)),
-      };
+      }));
     });
   });
 

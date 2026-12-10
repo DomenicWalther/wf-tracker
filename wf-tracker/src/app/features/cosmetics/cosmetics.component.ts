@@ -1,3 +1,4 @@
+import { collectionGroupReleased } from '../../core/config/content-availability';
 import { Component, computed, ChangeDetectionStrategy } from '@angular/core';
 import { TrackerData, ChecklistGroup } from '../../core/models/tracker.models';
 import { ChecklistPageComponent } from '../../shared/components/checklist-page/checklist-page.component';
@@ -32,6 +33,7 @@ export class CosmeticsComponent extends ChecklistPageBase {
     for (const [cat, subs] of Object.entries(raw)) {
       if (cat === 'TENNOGEN' && !s.tennogen) continue;
       for (const [sub, items] of Object.entries(subs)) {
+        if (!collectionGroupReleased(sub)) continue;
         if (cat === 'TENNOGEN' && sub === 'CONSOLE' && !s.consoleExclusive) continue;
         if (cat === 'REMAINING COSMETICS' && sub === 'Extra' && !s.extra) continue;
         const groupName = cat + (sub !== 'General' ? ' – ' + sub : '');

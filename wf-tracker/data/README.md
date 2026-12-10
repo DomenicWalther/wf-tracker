@@ -29,3 +29,18 @@ committed, so deploys work even if their build command doesn't run the merge.
 
 The merge script errors if a `data/*.json` file isn't registered in `SECTION_ORDER`,
 or if a registered key has no file — so the two can't silently drift.
+
+## Stable collection identities
+
+Decoration entries can be strings or `{ "id": "official unique path", "name": "Display name", "detail": "Optional disambiguator" }`.
+Keep an object's `id` stable when changing its label. Existing strings continue
+to use their names as storage keys. This supports independently collectible
+items with the same displayed name, such as the eight Tethyan Tatters.
+
+Use `mastery: false` on ability equipment with no independent Mastery progress.
+Omit a Railjack component's `bonus` when only its ownership is verified; do not
+invent a maximum. Per-item Arcane rank exceptions live in
+`src/app/core/config/arcane-ranks.ts`. Renaming an existing storage identity also
+requires a compatibility entry in `content-migration-data.ts` and a migration
+regression check. See `../../docs/content-update-2026-12-10.md` for this update's
+source references and deliberately deferred data.

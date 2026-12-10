@@ -63,7 +63,14 @@
     "Universal Fallout",
     "Velocity",
     "Victory",
-    "Warmth"
+    "Warmth",
+    "Transposition",
+    "Excision",
+    "Glacier",
+    "Rapport",
+    "Barricade",
+    "Investment",
+    "Thermodynamic"
   ],
   "primary": [
     "Blight",
@@ -81,7 +88,9 @@
     "Obstruct",
     "Overcharge",
     "Plated Round",
-    "Shotgun Vendetta"
+    "Shotgun Vendetta",
+    "Shotgun Chipflip",
+    "Darkshot"
   ],
   "secondary": [
     "Akimbo Slip Shot",
@@ -101,7 +110,9 @@
     "Merciless",
     "Outburst",
     "Shiver",
-    "Surge"
+    "Surge",
+    "Dauntless",
+    "Targe"
   ],
   "melee": [
     "Afflictions",
@@ -115,7 +126,8 @@
     "Fortification",
     "Influence",
     "Retaliation",
-    "Vortex"
+    "Vortex",
+    "Scourge"
   ],
   "operator": [
     "Emergence Dissipate",
@@ -139,7 +151,8 @@
     "Magus Repair",
     "Magus Replenish",
     "Magus Revert",
-    "Magus Vigor"
+    "Magus Vigor",
+    "Phase"
   ],
   "amp": [
     "Eternal Eradicate",

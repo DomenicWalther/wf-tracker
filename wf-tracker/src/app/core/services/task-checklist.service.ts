@@ -1,3 +1,4 @@
+import { addContentTasks } from '../config/content-tasks';
 import { Injectable, signal, computed, OnDestroy } from '@angular/core';
 
 // ─── Types ────────────────────────────────────────────────────────────────────
@@ -100,7 +101,7 @@ export const SECTIONS: TaskSection[] = [
     id: 'weekly', title: 'Weekly Tasks', resetType: 'weekly',
     tasks: [
       { id: 'weekly_nightwave_complete', label: 'Nightwave',              description: 'Knock out the weekly Nightwave challenges to earn NW Standing.' },
-      { id: 'weekly_nightwave_spend',    label: 'Nightwave (Spend)',       description: 'Spend accumulated Nightwave credits on Aura mods, Catalysts, Reactors, or other rewards.' },
+      { id: 'weekly_nightwave_spend',    label: 'Nightwave (Spend)',       description: 'Check permanent Cred offerings, including Nightwave landing craft blueprints, Aura mods, weapon blueprints and rotating augments/cosmetics.' },
       { id: 'weekly_ayatan',             label: 'Ayatan Treasure Hunt',   description: "Run Maroo's weekly mission to earn a free Ayatan Sculpture.", location: "Maroo's Bazaar, Mars" },
       { id: 'weekly_clem',               label: 'Help Clem',              description: "Run Clem's weekly Survival mission — he counts on you.",      location: 'Any Relay', prereq: 'A Man of Few Words' },
       { id: 'weekly_kahl_garrison',      label: 'Break Narmer',           description: "Play through Kahl's weekly mission to earn Stock for the Garrison shop.", location: "Drifter's Camp, Earth", prereq: 'Veilbreaker' },
@@ -111,8 +112,8 @@ export const SECTIONS: TaskSection[] = [
         id: 'weekly_search_pulses', label: 'Search Pulses', description: 'Use 5 weekly search pulses on Netracells and Archimedeas.', isParent: true,
         subtasks: [
           { id: 'weekly_netracells', label: 'Netracells',                description: 'Run up to 5 Netracell missions this week for a chance at Archon Shards.', location: 'Sanctum Anatomica, Deimos', prereq: 'Whispers in the Walls',  info: 'Costs 1 Search Pulse per mission' },
-          { id: 'weekly_eda',        label: 'Elite Deep Archimedea',     description: 'Take on the Elite Deep Archimedea for strong Archon Shard drop chances (endgame content).', location: 'Sanctum Anatomica, Deimos', prereq: 'Rank 5 Cavia',            info: 'Costs 2 Search Pulses to unlock' },
-          { id: 'weekly_eta',        label: 'Elite Temporal Archimedea', description: 'Take on the Elite Temporal Archimedea for strong Archon Shard drop chances (endgame content).', location: 'Höllvania Central Mall',     prereq: 'Rank 5 The Hex',          info: 'Costs 2 Search Pulses to unlock' },
+          { id: 'weekly_eda',        label: 'Elite Deep Archimedea',     description: 'Take on the Elite Deep Archimedea for strong Archon Shard drop chances (endgame content).', location: 'Sanctum Anatomica, Deimos', prereq: 'Rank 5 Cavia',            info: 'Costs 2 Search Pulses to unlock; legendary reward at 34 points, final reward at 37; matched Warframe worth 1 point' },
+          { id: 'weekly_eta',        label: 'Elite Temporal Archimedea', description: 'Take on the Elite Temporal Archimedea for strong Archon Shard drop chances (endgame content).', location: 'Höllvania Central Mall',     prereq: 'Rank 5 The Hex',          info: 'Costs 2 Search Pulses to unlock; legendary reward at 34 points, final reward at 37; matched Warframe worth 1 point' },
         ]
       },
       { id: 'weekly_calendar',       label: '1999 Calendar',             description: 'Finish this week\'s Calendar objectives in 1999.',     location: 'POM-2 PC (Base of Operations)', prereq: 'The Hex' },
@@ -124,10 +125,10 @@ export const SECTIONS: TaskSection[] = [
         subtasks: [
           { id: 'weekly_iron_wake',  label: 'Paladino',           description: 'Exchange Riven Slivers with Paladino.',                                   location: 'Iron Wake, Earth',          prereq: 'The Chains of Harrow' },
           { id: 'weekly_yonta',      label: 'Archimedian Yonta',  description: 'Convert Voidplumes into Kuva via her weekly trade.',                       location: 'Chrysalith, Zariman',        prereq: 'Angels of the Zariman' },
-          { id: 'weekly_acridies',   label: 'Acrithis',           description: 'Browse her weekly stock and spend Pathos Clamps — Catalysts and Reactors are worth prioritising.', location: 'Duviri/Dormizone', prereq: 'The Duviri Paradox' },
+          { id: 'weekly_acridies',   label: 'Acrithis',           description: 'Browse weekly stock. Kuva: 10,000 for 10 Pathos Clamps.', location: 'Duviri/Dormizone', prereq: 'The Duviri Paradox' },
           { id: 'weekly_teshin',     label: 'Teshin (Steel Path)', description: "Browse Teshin's Steel Essence shop — Umbra Forma rotates in every 8 weeks.", location: 'Any Relay',                prereq: 'Steel Path unlocked' },
           { id: 'weekly_bird3',      label: 'Bird 3',             description: 'Spend 30 000 Cavia Standing to purchase the weekly Archon Shard.',          location: 'Sanctum Anatomica, Deimos', prereq: 'Rank 5 Cavia' },
-          { id: 'weekly_nightcap',   label: 'Nightcap',           description: 'Hand over Fergolyte in exchange for Kuva and an Ayatan Sculpture.',         location: 'Fortuna, Venus',             prereq: 'The New War' },
+          { id: 'weekly_nightcap',   label: 'Nightcap',           description: 'Kuva: 14,000 for 75 Fergolyte, 3 purchases per week; also check Ayatan offerings.',         location: 'Fortuna, Venus',             prereq: 'The New War' },
         ]
       },
     ]
@@ -142,6 +143,8 @@ export const SECTIONS: TaskSection[] = [
     ]
   }
 ];
+
+addContentTasks(SECTIONS);
 
 // ─── Date helpers ─────────────────────────────────────────────────────────────
 

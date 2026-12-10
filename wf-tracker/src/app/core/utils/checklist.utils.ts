@@ -1,4 +1,5 @@
-import { ChecklistGroup } from '../models/tracker.models';
+import { collectionId, collectionLabel } from './collection-entry';
+import { ChecklistGroup, CollectionEntry } from '../models/tracker.models';
 
 /**
  * Title-cases a raw data-key string by capitalising the first letter of each
@@ -16,17 +17,17 @@ export function titleCase(s: string): string {
  * @param isChecked  Callback that returns the current checked state for a key.
  */
 export function buildFlatGroups(
-  raw: Record<string, string[]> | null | undefined,
+  raw: Record<string, CollectionEntry[]> | null | undefined,
   prefix: string,
   isChecked: (key: string) => boolean,
 ): ChecklistGroup[] {
   if (!raw) return [];
   return Object.entries(raw).map(([group, items]) => ({
     name: titleCase(group),
-    items: items.map(name => ({
-      key: prefix + name,
-      label: name,
-      checked: isChecked(prefix + name),
+    items: items.map(entry => ({
+      key: prefix + collectionId(entry),
+      label: collectionLabel(entry),
+      checked: isChecked(prefix + collectionId(entry)),
     })),
   }));
 }

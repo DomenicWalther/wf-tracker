@@ -112,5 +112,17 @@
     "variants": [
       "Seeking Shuriken"
     ]
+  },
+  {
+    "name": "Savage Silence",
+    "variants": [
+      "Savage Silence"
+    ]
+  },
+  {
+    "name": "Reactive Storm",
+    "variants": [
+      "Reactive Storm"
+    ]
   }
 ]

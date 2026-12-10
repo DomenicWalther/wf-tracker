@@ -1,3 +1,8 @@
+import { collectionGroupReleased } from '../config/content-availability';
+import { relicKey } from './relic-key';
+import { arcaneColumnKeys, arcaneMaxRank } from '../config/arcane-ranks';
+import { collectionId } from './collection-entry';
+import { railjackKey } from './railjack-key';
 /**
  * SINGLE SOURCE OF TRUTH for per-section progress counting.
  *
@@ -28,9 +33,6 @@ export interface SectionProgress {
 
 export type IsChecked = (key: string) => boolean;
 
-/** Arcane groups that cap at rank 3 (4 copies), so they expose fewer rank columns. */
-const LIMITED_ARCANE_GROUPS = new Set(['operator', 'amp', 'kitgun', 'zaw']);
-
 /** Sections whose progress is a flat one-key-per-data-name list. */
 type SimpleSection =
   | 'quests' | 'subsume' | 'items' | 'codex' | 'market' | 'extra' | 'modularGear';
@@ -42,12 +44,10 @@ function arcaneKeys(d: TrackerData, settings: TrackerSettings): string[] {
   const psycho = settings.arcane.psycho;
   const keys: string[] = [];
   for (const [group, items] of Object.entries(d.arcanes)) {
-    const limited = LIMITED_ARCANE_GROUPS.has(group);
-    const cols = psycho
-      ? (limited ? ['owned', 'r1', 'r2', 'maxed'] : ['owned', 'r1', 'r2', 'r3', 'r4', 'maxed'])
-      : ['owned', 'maxed'];
     for (const name of items) {
-      for (const col of cols) keys.push(arcaneKey(group, name, col));
+      for (const col of arcaneColumnKeys(arcaneMaxRank(group, name), psycho)) {
+        keys.push(arcaneKey(group, name, col));
+      }
     }
   }
   return keys;
@@ -96,9 +96,9 @@ function railjackKeys(d: TrackerData, settings: TrackerSettings): string[] {
   for (const name of d.railjack?.intrinsics ?? []) keys.push(`rj:intr:${name}`);
   const components = d.railjack?.components ?? [];
   if (settings.railjack.partHoarder) {
-    for (const c of components) keys.push(`rj:comp:${c.house}:${c.component}:${c.bonus}`);
+    for (const c of components) keys.push(railjackKey(c, true));
   } else {
-    const unique = new Set(components.map(c => `rj:comp:${c.house}:${c.component}`));
+    const unique = new Set(components.map(c => railjackKey(c, false)));
     keys.push(...unique);
   }
   return keys;
@@ -110,9 +110,9 @@ function relicKeys(d: TrackerData, settings: TrackerSettings): string[] {
     ? ['owned', 'exceptional', 'flawless', 'radiant']
     : ['owned', 'radiant'];
   const keys: string[] = [];
-  for (const items of Object.values(d.relics)) {
+  for (const [era, items] of Object.entries(d.relics)) {
     for (const name of items) {
-      for (const col of cols) keys.push(col === 'owned' ? `relic:${name}` : `relic:${name}:${col}`);
+      for (const col of cols) keys.push(relicKey(era, name, col));
     }
   }
   return keys;
@@ -169,6 +169,7 @@ function cosmeticsKeys(d: TrackerData, settings: TrackerSettings): string[] {
   for (const [cat, subs] of Object.entries(d.cosmetics)) {
     if (cat === 'TENNOGEN' && !s.tennogen) continue;
     for (const [sub, items] of Object.entries(subs)) {
+      if (!collectionGroupReleased(sub)) continue;
       if (cat === 'TENNOGEN' && sub === 'CONSOLE' && !s.consoleExclusive) continue;
       if (cat === 'REMAINING COSMETICS' && sub === 'Extra' && !s.extra) continue;
       for (const name of items) keys.push(`cos:${name}`);
@@ -181,6 +182,7 @@ function collectableKeys(d: TrackerData, settings: TrackerSettings): string[] {
   if (!d.collectable) return [];
   const keys: string[] = [];
   for (const [group, items] of Object.entries(d.collectable)) {
+    if (!collectionGroupReleased(group)) continue;
     if (group === 'OLD IMPOSSIBLE GLYPHS' && !settings.collectable.old) continue;
     for (const name of items) keys.push(`col:${name}`);
   }
@@ -192,7 +194,7 @@ function decorationKeys(d: TrackerData, settings: TrackerSettings): string[] {
   const keys: string[] = [];
   for (const [group, items] of Object.entries(d.decorations)) {
     if (group === 'Tennocon Locked' && !settings.decorations.extra) continue;
-    for (const name of items) keys.push(`dec:${name}`);
+    for (const entry of items) keys.push(`dec:${collectionId(entry)}`);
   }
   return keys;
 }
@@ -256,6 +258,7 @@ function gearProgress(d: TrackerData, settings: TrackerSettings, isChecked: IsCh
     if (!primeOnly) {
       for (const item of regularItems) {
         for (const col of sectionCols) {
+          if (col.key === 'mastery' && item.mastery === false) continue;
           total++;
           if (checked(item.name, col.key)) completed++;
         }
@@ -267,7 +270,7 @@ function gearProgress(d: TrackerData, settings: TrackerSettings, isChecked: IsCh
       continue;
     }
     const upgradeCols = sectionCols.filter(c => c.key !== 'mastery').map(c => c.key);
-    const r = countGearSection(regularItems.map(i => i.name), upgradeCols, checked);
+    const r = countGearSection(regularItems.map(i => i.name), upgradeCols, checked, name => regularItems.find(i => i.name === name)?.mastery !== false);
     total += r.total;
     completed += r.completed;
     for (const item of dualItems) {

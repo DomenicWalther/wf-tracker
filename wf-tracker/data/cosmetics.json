@@ -70,7 +70,12 @@
       "Octavia Netrahymn",
       "Hildryn Sarcostema",
       "Dagath Voiddax",
-      "Qorvex Sarcophago"
+      "Qorvex Sarcophago",
+      "Oraxia Agamva Helmet",
+      "Citrine Heliotropia Helmet",
+      "Nokko Mycosec Helmet",
+      "Kullervo Ascophilia Helmet",
+      "Harrow Profitas Helmet"
     ],
     "WARFRAME": [
       "Chrome Drevni",
@@ -254,7 +259,11 @@
       "Hildryn Sarcostema",
       "Dagath Yhava",
       "Voruna Kuvael Drahkaanis",
-      "Citrine Celestis"
+      "Citrine Celestis",
+      "Kullervo Ascophilia Skin",
+      "Harrow Profitas Skin",
+      "Jade Coven Skin",
+      "Voruna Niou Skin"
     ],
     "SYANDANA": [
       "Ak-Sura",
@@ -324,7 +333,9 @@
       "Tenui",
       "Rhodora",
       "Xikonos",
-      "Gothica"
+      "Gothica",
+      "Reliquia Syandana",
+      "Niou Syandana"
     ],
     "WARFRAME ARMOR": [
       "Asakage Blade Of The Lotus",
@@ -420,7 +431,8 @@
       "Ninurta Claw",
       "Silicai Fist",
       "Whip Jotunheim",
-      "Arcosolium Arca Plasmor"
+      "Arcosolium Arca Plasmor",
+      "Heavy Blade Ignakk Skin"
     ],
     "SHIPS": [
       "Liset Hellkite",
@@ -465,7 +477,8 @@
       "Millennium Visor Diadem",
       "Choroid Oculus",
       "Eternalia Tower Oculus",
-      "Stygean Oculus"
+      "Stygean Oculus",
+      "Haemadys Mask"
     ],
     "ALL PLATFORMS": [
       "Tennogen Weapon Skin Bundle"
@@ -539,6 +552,13 @@
       "TennoGen Bundle LXV",
       "TennoGen Bundle LXVI",
       "TennoGen Bundle LXVII"
+    ],
+    "Signa": [
+      "Centurio Signa",
+      "Acheta Signa",
+      "Vermis Signa",
+      "Gothica Signa",
+      "Cykronox Signa"
     ]
   },
   "REMAINING COSMETICS": {
@@ -693,7 +713,16 @@
       "Roathe Gemini",
       "Voruna Medeina",
       "Lyon Gemini",
-      "Marie Gemini"
+      "Marie Gemini",
+      "Ryoku Gemini Skin",
+      "Vena Gemini Skin",
+      "Dante Tytonis Skin",
+      "Mesa Heirloom Skin",
+      "Baruuk Shaoshi Skin",
+      "Qorvex Basilica Skin",
+      "Banshee Threnodia Skin",
+      "Brysko Chimera Skin",
+      "Koumei Enshoujo Skin"
     ],
     "Weapons": [
       "Acceltra Caduceus",
@@ -1026,7 +1055,35 @@
       "Cychel Glaive",
       "Latron Solstice",
       "Shedu Day Of The Dead",
-      "Okina Day Of The Dead"
+      "Okina Day Of The Dead",
+      "Atomos Day Of The Dead",
+      "Noctua Lophos",
+      "Gallistrix Warfan Skin",
+      "Mesa Heirloom Regulators Skin",
+      "Rathan Sword & Shield Skin",
+      "Magistar Daybreak Skin",
+      "Bubonico Daybreak Skin",
+      "Kompressa Daybreak Skin",
+      "Mandonel Chythedra Skin",
+      "Neote Rapier Skin",
+      "Niveus Nepheri Skin",
+      "Niveus Dark Split-Sword Skin",
+      "Niveus Dark Dagger Skin",
+      "Niveus Dark Sword Skin",
+      "Niveus Paracesis Skin",
+      "Niveus Orvius Skin",
+      "Niveus Glaxion Skin",
+      "Niveus Quellor Skin",
+      "Vacis Amp Skin",
+      "Narissen Polearm Skin",
+      "Dazannah Nikana Skin",
+      "Dazannah Kunai Skin",
+      "Dazannah Staff Skin",
+      "Dazannah Bow Skin",
+      "Dazannah Hammer Skin",
+      "Dazannah Archgun Skin",
+      "Dazannah Glaive Skin",
+      "Dazannah Lever Rifle Skin"
     ],
     "Syandana": [
       "Abbera Prime",
@@ -1248,7 +1305,23 @@
       "Triodic Prime",
       "Broca Solstice",
       "Valdur's",
-      "Monarcierro Day Of The Dead"
+      "Monarcierro Day Of The Dead",
+      "Orion's Swaddle Syandana",
+      "Sirius' Swaddle Syandana",
+      "Lanex Prime Syandana",
+      "Globakk Syandana",
+      "Dax Daybreak Syandana",
+      "Durumi Syandana",
+      "Sphatika Prime Syandana",
+      "Garkulek Syandana",
+      "Dhampyre Syandana",
+      "Rainwalker Syandana",
+      "Malabou Syandana",
+      "Laenta Prime Syandana",
+      "Cleaving Glaive Two Tails Syandana",
+      "Cleaving Glaive Square Syandana",
+      "Sump Warbanner Syandana",
+      "Sump Shawl Syandana"
     ],
     "Armor": [
       "Etheria Shoulder Plates",
@@ -1638,7 +1711,27 @@
       "Grandis XVII Sporoi",
       "Grandis XVIII Kalika",
       "Grandis XIX Phloios",
-      "Grandis XX Perigone"
+      "Grandis XX Perigone",
+      "Daurus Prime Shoulder Plates",
+      "Daurus Prime Chest Plate",
+      "Daurus Prime Leg Plates",
+      "Opula Shoulder Armor",
+      "Opula Chest Armor",
+      "Opula Leg Armor",
+      "Tidon Shoulder Medallion",
+      "Tidon Chest Medallion",
+      "Tidon Leg Medallion",
+      "Contegorus Greaves",
+      "Contegorus Pauldrons",
+      "Contegorus Chest Plate",
+      "Rainwalker Shoulderpads",
+      "Fussami Arm Tassel",
+      "Fussami Chest Pendant",
+      "Fussami Leg Tassel",
+      "Kotinos Prime Pauldron",
+      "Kotinos Prime Chest Armor",
+      "Kotinos Prime Leg Armor",
+      "Sump Pauldrons"
     ],
     "Signa": [
       "Ember Heirloom",
@@ -1660,7 +1753,13 @@
       "Valkyr Heirloom",
       "Fumulo",
       "Kyzen",
-      "Karotic"
+      "Karotic",
+      "Mesa Heirloom Signa",
+      "Liania Signa",
+      "Isageum Signa",
+      "Conquera Cateura Signa",
+      "Kigah Signa",
+      "Sump Signa"
     ],
     "Helmets": [
       "Ash Locust",
@@ -1786,7 +1885,11 @@
       "Nekros Irkalla",
       "Oraxia Chelicera",
       "Nokko  Mycorrhiza",
-      "Uriel Asmodion"
+      "Uriel Asmodion",
+      "Styanax Prime Bare Helmet",
+      "Mesa Heirloom Helmet",
+      "Narin Baridegi Helmet",
+      "Brysko Quarryhunter Helmet"
     ],
     "Sugatra": [
       "Alumeti",
@@ -1841,7 +1944,12 @@
       "Tammpet",
       "Immortal Breathe",
       "Pyra Opula",
-      "Immortal Breath"
+      "Immortal Breath",
+      "Drippy Keychain Sugatra",
+      "Atomicycle Key Sugatra",
+      "Daman Daybreak Sugatra",
+      "Alumeti Prime Sugatra",
+      "Jack O'Naut Keychain Sugatra"
     ],
     "Color Pallets": [
       "Agony",
@@ -1906,7 +2014,9 @@
       "Prime Lacquer",
       "Rhino Heirloom",
       "Sanctum",
-      "Valkyr Heirloom"
+      "Valkyr Heirloom",
+      "Mesa Heirloom",
+      "Entropic Color Palette"
     ],
     "Materials": [
       "Amarast Facets",
@@ -2100,11 +2210,14 @@
       "Dragondance Sentinel Wings",
       "Taxon Day Of The Dead",
       "Vermillion Kavat Armor",
-      "Atmos Day Of The Dead",
       "Harka Kubrow Armor",
-      "Calaverite Sentinel Mask",
+      "Calaverita Sentinel Mask",
       "Calaverita Sentinel Tail",
-      "Calaverite Sentinel Wing"
+      "Calaverita Sentinel Wing",
+      "Gast Sentinel Mask",
+      "Gast Sentinel Wings",
+      "Gast Sentinel Tail",
+      "Laika Hound Skin"
     ],
     "Kaithe": [
       "Aebolg Tail",
@@ -2134,7 +2247,11 @@
       "Histornam Kaithe",
       "Aetigo Tail",
       "Histornam Tail",
-      "Psyacus Tail"
+      "Psyacus Tail",
+      "Sump Kaithe Skin",
+      "Dazannah Saddle",
+      "Dazannah Chamfron",
+      "Dazannah Tail"
     ],
     "Fur colors and patterns": [
       "Alchemy Black",
@@ -2584,7 +2701,17 @@
       "Atmosphor",
       "Star-Child Diadem",
       "Kayota Day Of The Dead",
-      "Tauron Prime Suit"
+      "Tauron Prime Suit",
+      "Kaneshell Atomicycle Jacket",
+      "Kaneshell Atomicycle Helmet",
+      "Kaneshell Atomicycle Leggings",
+      "Kaneshell Atomicycle Sleeves",
+      "Teisatz Oculus",
+      "Spinele Prime Facial Accessory",
+      "Spinele Prime Earpiece",
+      "Spinele Prime Oculus",
+      "Catulast Operator Sylket",
+      "Forelock Kaithetails"
     ],
     "Ship": [
       "Arclite Landing Craft",
@@ -2630,7 +2757,12 @@
       "Mantis Iridos",
       "Parallax Raya",
       "Scimitar Magus",
-      "Skaut Day Of The Dead"
+      "Skaut Day Of The Dead",
+      "Bladeswarm Liset Skin",
+      "Bloodfrenzy Liset Skin",
+      "Niveus Liset Skin",
+      "Liset Calaverita Skin",
+      "Skaut Prime Skin"
     ],
     "Bike": [
       "Finish Line Livery",
@@ -2715,7 +2847,15 @@
       "Purple Velocipod K-Drive",
       "White Velocipod K-Drive",
       "Iridos Voidrig Necramech",
-      "Phelonyx Parazon"
+      "Phelonyx Parazon",
+      "Mesa Heirloom Duster"
+    ],
+    "Pending Tennobaum — 6 January 2027": [
+      "Thornbak Solstice Skin",
+      "Kompressa Solstice Skin",
+      "Furax Solstice Skin",
+      "Sigma Solstice Armor Set",
+      "Mistelsprigg Signa"
     ]
   }
 }

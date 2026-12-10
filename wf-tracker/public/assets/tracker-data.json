@@ -113,6 +113,18 @@
       "variants": [
         "Seeking Shuriken"
       ]
+    },
+    {
+      "name": "Savage Silence",
+      "variants": [
+        "Savage Silence"
+      ]
+    },
+    {
+      "name": "Reactive Storm",
+      "variants": [
+        "Reactive Storm"
+      ]
     }
   ],
   "quests": [
@@ -156,7 +168,12 @@
     "Mask of the Revenant",
     "The Silver Grove",
     "The Limbo Theorem",
-    "The Jordas Precept"
+    "The Jordas Precept",
+    "Jade Shadows: Constellations",
+    "Prologue to Tau: Lua",
+    "Prologue to Tau: Vessel",
+    "Prologue to Tau: Eris Mortem",
+    "Tau"
   ],
   "gear": {
     "warframes": [
@@ -528,7 +545,9 @@
         ],
         "sharedColumns": [
           "shards",
-          "tau"
+          "tau",
+          "mastery",
+          "lens"
         ]
       },
       {
@@ -633,6 +652,22 @@
       },
       {
         "name": "Zephyr Prime",
+        "isFounderOnly": false
+      },
+      {
+        "name": "Narin",
+        "isFounderOnly": false
+      },
+      {
+        "name": "Citrine Prime",
+        "isFounderOnly": false
+      },
+      {
+        "name": "Brysko",
+        "isFounderOnly": false
+      },
+      {
+        "name": "Kullervo Prime",
         "isFounderOnly": false
       }
     ],
@@ -840,7 +875,7 @@
         "isFounderOnly": false
       },
       {
-        "name": "EEV-5 Jupiter",
+        "name": "EFV-5 Jupiter",
         "isFounderOnly": false
       },
       {
@@ -1398,6 +1433,30 @@
       },
       {
         "name": "Zhuge Prime",
+        "isFounderOnly": false
+      },
+      {
+        "name": "Haalvu",
+        "isFounderOnly": false
+      },
+      {
+        "name": "Nunchasa",
+        "isFounderOnly": false
+      },
+      {
+        "name": "Steflos Prime",
+        "isFounderOnly": false
+      },
+      {
+        "name": "Vondar",
+        "isFounderOnly": false
+      },
+      {
+        "name": "Rauta Prime",
+        "isFounderOnly": false
+      },
+      {
+        "name": "Purgator 1",
         "isFounderOnly": false
       }
     ],
@@ -1994,6 +2053,10 @@
       },
       {
         "name": "Zymos",
+        "isFounderOnly": false
+      },
+      {
+        "name": "Aksondol",
         "isFounderOnly": false
       }
     ],
@@ -3040,6 +3103,30 @@
       {
         "name": "Zenistar",
         "isFounderOnly": false
+      },
+      {
+        "name": "Pride",
+        "isFounderOnly": false
+      },
+      {
+        "name": "Wrath",
+        "isFounderOnly": false
+      },
+      {
+        "name": "Corufell Prime",
+        "isFounderOnly": false
+      },
+      {
+        "name": "Dabormu",
+        "isFounderOnly": false
+      },
+      {
+        "name": "Rain & Shine",
+        "isFounderOnly": false
+      },
+      {
+        "name": "Vitrica Prime",
+        "isFounderOnly": false
       }
     ],
     "companions": [
@@ -3354,6 +3441,16 @@
       {
         "name": "Venari Prime Claws",
         "isFounderOnly": false
+      },
+      {
+        "name": "Laika",
+        "isFounderOnly": false,
+        "mastery": false
+      },
+      {
+        "name": "Stena-Zix",
+        "isFounderOnly": false,
+        "mastery": false
       }
     ],
     "archwings": [
@@ -3420,7 +3517,7 @@
         "isFounderOnly": false
       },
       {
-        "name": "Balefire Charge",
+        "name": "Balefire Charger",
         "isFounderOnly": false
       },
       {
@@ -3520,11 +3617,11 @@
         "isFounderOnly": false
       },
       {
-        "name": "LandSlide",
+        "name": "Landslide Fists",
         "isFounderOnly": false
       },
       {
-        "name": "Landslide Prime",
+        "name": "Landslide Fists Prime",
         "isFounderOnly": false
       },
       {
@@ -3590,6 +3687,11 @@
       {
         "name": "Plexus",
         "isFounderOnly": false
+      },
+      {
+        "name": "Corecracker",
+        "isFounderOnly": false,
+        "mastery": false
       }
     ],
     "archGuns": [
@@ -4272,7 +4374,14 @@
       "Universal Fallout",
       "Velocity",
       "Victory",
-      "Warmth"
+      "Warmth",
+      "Transposition",
+      "Excision",
+      "Glacier",
+      "Rapport",
+      "Barricade",
+      "Investment",
+      "Thermodynamic"
     ],
     "primary": [
       "Blight",
@@ -4290,7 +4399,9 @@
       "Obstruct",
       "Overcharge",
       "Plated Round",
-      "Shotgun Vendetta"
+      "Shotgun Vendetta",
+      "Shotgun Chipflip",
+      "Darkshot"
     ],
     "secondary": [
       "Akimbo Slip Shot",
@@ -4310,7 +4421,9 @@
       "Merciless",
       "Outburst",
       "Shiver",
-      "Surge"
+      "Surge",
+      "Dauntless",
+      "Targe"
     ],
     "melee": [
       "Afflictions",
@@ -4324,7 +4437,8 @@
       "Fortification",
       "Influence",
       "Retaliation",
-      "Vortex"
+      "Vortex",
+      "Scourge"
     ],
     "operator": [
       "Emergence Dissipate",
@@ -4348,7 +4462,8 @@
       "Magus Repair",
       "Magus Replenish",
       "Magus Revert",
-      "Magus Vigor"
+      "Magus Vigor",
+      "Phase"
     ],
     "amp": [
       "Eternal Eradicate",
@@ -5483,7 +5598,7 @@
       "category": "Warframe Augment"
     },
     {
-      "name": "Resonating Quake",
+      "name": "Gaseous Quake",
       "maxRank": 3,
       "category": "Warframe Augment"
     },
@@ -10718,7 +10833,7 @@
       "category": "K-Drive"
     },
     {
-      "name": "Sonic Fracture",
+      "name": "Sonic Siphon",
       "maxRank": 3,
       "category": "Warframe Augment"
     },
@@ -11856,6 +11971,201 @@
       "name": "Ward Recovery",
       "maxRank": 3,
       "category": "Conclave Augment"
+    },
+    {
+      "name": "Sensate Rounds",
+      "maxRank": 5,
+      "category": "Primary"
+    },
+    {
+      "name": "Sensate Shell",
+      "maxRank": 5,
+      "category": "Primary"
+    },
+    {
+      "name": "Sensate Shot",
+      "maxRank": 5,
+      "category": "Secondary"
+    },
+    {
+      "name": "Sensate Strike",
+      "maxRank": 5,
+      "category": "Melee"
+    },
+    {
+      "name": "Sensate Claws",
+      "maxRank": 5,
+      "category": "Companion"
+    },
+    {
+      "name": "Sensate Edge",
+      "maxRank": 5,
+      "category": "Archwing"
+    },
+    {
+      "name": "Sensate Barrel",
+      "maxRank": 5,
+      "category": "Archwing"
+    },
+    {
+      "name": "Regenerating Vitality",
+      "maxRank": 10,
+      "category": "Warframe"
+    },
+    {
+      "name": "Evasive Recovery",
+      "maxRank": 5,
+      "category": "Warframe"
+    },
+    {
+      "name": "Essence Siphon",
+      "maxRank": 0,
+      "category": "Parazon"
+    },
+    {
+      "name": "Detonation Injector",
+      "maxRank": 0,
+      "category": "Parazon"
+    },
+    {
+      "name": "Elemental Focus",
+      "maxRank": 5,
+      "category": "Aura"
+    },
+    {
+      "name": "Sentient Training",
+      "maxRank": 5,
+      "category": "Aura"
+    },
+    {
+      "name": "Kinbound Hornet Strike",
+      "maxRank": 10,
+      "category": "Secondary"
+    },
+    {
+      "name": "Kinbound Gunslinger",
+      "maxRank": 10,
+      "category": "Secondary"
+    },
+    {
+      "name": "Focus Fire",
+      "maxRank": 5,
+      "category": "Primary"
+    },
+    {
+      "name": "Overkill",
+      "maxRank": 5,
+      "category": "Primary"
+    },
+    {
+      "name": "Crack Shot",
+      "maxRank": 5,
+      "category": "Secondary"
+    },
+    {
+      "name": "Exploitation",
+      "maxRank": 3,
+      "category": "Primary"
+    },
+    {
+      "name": "Point Attraction",
+      "maxRank": 3,
+      "category": "Primary"
+    },
+    {
+      "name": "Death Sender",
+      "maxRank": 3,
+      "category": "Primary"
+    },
+    {
+      "name": "Final Mercy",
+      "maxRank": 3,
+      "category": "Secondary"
+    },
+    {
+      "name": "Caustic Trigger",
+      "maxRank": 3,
+      "category": "Primary"
+    },
+    {
+      "name": "Caustic Ravage",
+      "maxRank": 3,
+      "category": "Primary"
+    },
+    {
+      "name": "Caustic Scope",
+      "maxRank": 3,
+      "category": "Secondary"
+    },
+    {
+      "name": "Caustic Reach",
+      "maxRank": 3,
+      "category": "Melee"
+    },
+    {
+      "name": "Caustic Furor",
+      "maxRank": 3,
+      "category": "Companion"
+    },
+    {
+      "name": "Caustic Edge",
+      "maxRank": 3,
+      "category": "Archwing"
+    },
+    {
+      "name": "Caustic Ammo Chain",
+      "maxRank": 3,
+      "category": "Archwing"
+    },
+    {
+      "name": "Rakhali's Charge",
+      "maxRank": 3,
+      "category": "Warframe Augment"
+    },
+    {
+      "name": "Redline Barrage",
+      "maxRank": 3,
+      "category": "Warframe Augment"
+    },
+    {
+      "name": "Undying Rampage",
+      "maxRank": 3,
+      "category": "Warframe Augment"
+    },
+    {
+      "name": "Blazing Glory",
+      "maxRank": 3,
+      "category": "Warframe Augment"
+    },
+    {
+      "name": "Overpressured Rounds",
+      "maxRank": 5,
+      "category": "Primary Augment"
+    },
+    {
+      "name": "Prototype Shock Coils",
+      "maxRank": 5,
+      "category": "Primary Augment"
+    },
+    {
+      "name": "Brood's Oversurge",
+      "maxRank": 3,
+      "category": "Warframe Augment"
+    },
+    {
+      "name": "Cold Front",
+      "maxRank": 3,
+      "category": "Warframe Augment"
+    },
+    {
+      "name": "Gastroparesis",
+      "maxRank": 3,
+      "category": "Warframe Augment"
+    },
+    {
+      "name": "Infernum",
+      "maxRank": 3,
+      "category": "Warframe Augment"
     }
   ],
   "subsume": [
@@ -12114,6 +12424,18 @@
     {
       "warframe": "Zephyr",
       "ability": "Airburst"
+    },
+    {
+      "warframe": "Sirius & Orion",
+      "ability": "Jade Stars / Astral Shell"
+    },
+    {
+      "warframe": "Narin",
+      "ability": "Neote"
+    },
+    {
+      "warframe": "Brysko",
+      "ability": "Deadman's Hand"
     }
   ],
   "railjack": {
@@ -12128,12 +12450,12 @@
       {
         "house": "Lavan",
         "component": "Engines MK III",
-        "bonus": "Gain 20% Top Speed while shields are depleted"
+        "bonus": "Gain 50% Top Speed while shields are depleted"
       },
       {
         "house": "Lavan",
         "component": "Engines MK III",
-        "bonus": "Tenno gain 500 overshields after being launched from the Slingshot"
+        "bonus": "Tenno gain 1200 overshields after being launched from the Slingshot"
       },
       {
         "house": "Lavan",
@@ -12148,12 +12470,12 @@
       {
         "house": "Lavan",
         "component": "Reactor MK III",
-        "bonus": "Tenno gain 50% Damage increase for 5s after being launched from the Slingshot"
+        "bonus": "Tenno gain 50% Damage increase for 20s after being launched from the Slingshot"
       },
       {
         "house": "Lavan",
         "component": "Shield Array MK III",
-        "bonus": "Gain 1000% of Energy consumed using Battle Mods is converted to Shields"
+        "bonus": "Gain 1500% of Energy consumed using Battle Mods is converted to Shields"
       },
       {
         "house": "Lavan",
@@ -12183,12 +12505,12 @@
       {
         "house": "Vidar",
         "component": "Engines MK III",
-        "bonus": "Gain 50% boost speed while shield depleted"
+        "bonus": "Gain 100% boost speed while shield depleted"
       },
       {
         "house": "Vidar",
         "component": "Engines MK III",
-        "bonus": "Intruders on the Railjack will have their Armor reduced by 10%"
+        "bonus": "Intruders on the Railjack will have their Armor reduced by 50%"
       },
       {
         "house": "Vidar",
@@ -12203,7 +12525,7 @@
       {
         "house": "Vidar",
         "component": "Reactor MK III",
-        "bonus": "Tenno gain 50% Speed Boost for 5s when deploying their Archwing"
+        "bonus": "Tenno gain 50% Speed Boost for 20s when deploying their Archwing"
       },
       {
         "house": "Vidar",
@@ -12218,45 +12540,45 @@
       {
         "house": "Vidar",
         "component": "Shield Array MK III",
-        "bonus": "Every 10s, shields apply an Electrical proc to all enemies within 50m"
+        "bonus": "Every 10s, shields apply an Electrical proc to all enemies within 100m"
       },
       {
-        "house": "Zekti",
+        "house": "Zetki",
         "component": "Engines MK III",
         "bonus": "Shields regenerate 50% faster when Railjack is stationary"
       },
       {
-        "house": "Zekti",
+        "house": "Zetki",
         "component": "Engines MK III",
-        "bonus": "Tenno gain 20% weapon damage onboard Railjack"
+        "bonus": "Tenno gain 50% weapon damage onboard Railjack"
       },
       {
-        "house": "Zekti",
+        "house": "Zetki",
         "component": "Plating MK III",
         "bonus": "None"
       },
       {
-        "house": "Zekti",
+        "house": "Zetki",
         "component": "Reactor MK III",
         "bonus": "50% chance that an Electric Hazard will repair automatically after 5s"
       },
       {
-        "house": "Zekti",
+        "house": "Zetki",
         "component": "Reactor MK III",
         "bonus": "50% chance that a Fire Hazard will repair automatically after 5s"
       },
       {
-        "house": "Zekti",
+        "house": "Zetki",
         "component": "Reactor MK III",
         "bonus": "50% chance that an Ice Hazard will repair automatically after 5s"
       },
       {
-        "house": "Zekti",
+        "house": "Zetki",
         "component": "Shield Array MK III",
-        "bonus": "Gain 25% Railjack damage while shield depleted"
+        "bonus": "Gain 100% Railjack damage while shield depleted"
       },
       {
-        "house": "Zekti",
+        "house": "Zetki",
         "component": "Shield Array MK III",
         "bonus": "Tenno gain 10% shields onboard Railjack"
       },
@@ -12416,47 +12738,47 @@
         "bonus": "60% Electricity Damage"
       },
       {
-        "house": "Zekti",
+        "house": "Zetki",
         "component": "Apoc MK III",
         "bonus": "60% Fire Rate"
       },
       {
-        "house": "Zekti",
+        "house": "Zetki",
         "component": "Carcinnox MK III",
         "bonus": "60% Fire Rate"
       },
       {
-        "house": "Zekti",
+        "house": "Zetki",
         "component": "Cryophon MK III",
         "bonus": "60% Fire Rate"
       },
       {
-        "house": "Zekti",
+        "house": "Zetki",
         "component": "Glazio MK III",
         "bonus": "60% Fire Rate"
       },
       {
-        "house": "Zekti",
+        "house": "Zetki",
         "component": "Laith MK III",
         "bonus": "60% Fire Rate"
       },
       {
-        "house": "Zekti",
+        "house": "Zetki",
         "component": "Photor MK III",
         "bonus": "60% Heat Damage"
       },
       {
-        "house": "Zekti",
+        "house": "Zetki",
         "component": "Pulsar MK III",
         "bonus": "60% Fire Rate"
       },
       {
-        "house": "Zekti",
+        "house": "Zetki",
         "component": "Talyn MK III",
         "bonus": "60% Fire Rate"
       },
       {
-        "house": "Zekti",
+        "house": "Zetki",
         "component": "Vort MK III",
         "bonus": "60% Fire Rate"
       },
@@ -12504,6 +12826,114 @@
         "house": "Endurance",
         "component": "Elite",
         "bonus": "Killing an enemy heals all nearby allies by 500 over 10 seconds"
+      },
+      {
+        "house": "Lavan",
+        "component": "Vort MK IV"
+      },
+      {
+        "house": "Vidar",
+        "component": "Vort MK IV"
+      },
+      {
+        "house": "Zetki",
+        "component": "Vort MK IV"
+      },
+      {
+        "house": "Lavan",
+        "component": "Glazio MK IV"
+      },
+      {
+        "house": "Vidar",
+        "component": "Glazio MK IV"
+      },
+      {
+        "house": "Zetki",
+        "component": "Glazio MK IV"
+      },
+      {
+        "house": "Lavan",
+        "component": "Photor MK IV"
+      },
+      {
+        "house": "Vidar",
+        "component": "Photor MK IV"
+      },
+      {
+        "house": "Zetki",
+        "component": "Photor MK IV"
+      },
+      {
+        "house": "Lavan",
+        "component": "Cryophon MK IV"
+      },
+      {
+        "house": "Lavan",
+        "component": "Carcinnox MK IV"
+      },
+      {
+        "house": "Vidar",
+        "component": "Cryophon MK IV"
+      },
+      {
+        "house": "Vidar",
+        "component": "Carcinnox MK IV"
+      },
+      {
+        "house": "Zetki",
+        "component": "Cryophon MK IV"
+      },
+      {
+        "house": "Zetki",
+        "component": "Carcinnox MK IV"
+      },
+      {
+        "house": "Lavan",
+        "component": "Talyn MK IV"
+      },
+      {
+        "house": "Vidar",
+        "component": "Talyn MK IV"
+      },
+      {
+        "house": "Zetki",
+        "component": "Talyn MK IV"
+      },
+      {
+        "house": "Lavan",
+        "component": "Pulsar MK IV"
+      },
+      {
+        "house": "Vidar",
+        "component": "Pulsar MK IV"
+      },
+      {
+        "house": "Zetki",
+        "component": "Pulsar MK IV"
+      },
+      {
+        "house": "Lavan",
+        "component": "Apoc MK IV"
+      },
+      {
+        "house": "Vidar",
+        "component": "Apoc MK IV"
+      },
+      {
+        "house": "Zetki",
+        "component": "Apoc MK IV"
+      },
+      {
+        "house": "Lavan",
+        "component": "Laith MK IV"
+      },
+      {
+        "house": "Vidar",
+        "component": "Laith MK IV"
+      },
+      {
+        "house": "Zetki",
+        "component": "Laith MK IV"
       }
     ]
   },
@@ -12694,7 +13124,34 @@
       "Z1",
       "Z2",
       "Z3",
-      "Z4"
+      "Z4",
+      "A11",
+      "A12",
+      "A13",
+      "A14",
+      "B12",
+      "C14",
+      "C15",
+      "G15",
+      "G16",
+      "L7",
+      "L8",
+      "M10",
+      "M11",
+      "M12",
+      "N19",
+      "N27",
+      "O8",
+      "P10",
+      "Q3",
+      "R6",
+      "S18",
+      "S19",
+      "S20",
+      "T14",
+      "V11",
+      "V12",
+      "V20"
     ],
     "Meso": [
       "A1",
@@ -12873,7 +13330,35 @@
       "Z2",
       "Z3",
       "Z4",
-      "Z5"
+      "Z5",
+      "A10",
+      "A11",
+      "A12",
+      "B14",
+      "C11",
+      "C16",
+      "D8",
+      "D9",
+      "D10",
+      "E7",
+      "E8",
+      "E9",
+      "I3",
+      "K8",
+      "K9",
+      "L4",
+      "L5",
+      "S16",
+      "S23",
+      "S24",
+      "V15",
+      "V16",
+      "V17",
+      "V18",
+      "V19",
+      "V20",
+      "Y2",
+      "Z6"
     ],
     "Neo": [
       "A1",
@@ -13050,7 +13535,36 @@
       "Z8",
       "Z9",
       "Z10",
-      "Z11"
+      "Z11",
+      "A16",
+      "A17",
+      "A26",
+      "C8",
+      "C9",
+      "C10",
+      "C11",
+      "C12",
+      "D11",
+      "G10",
+      "H5",
+      "K10",
+      "L9",
+      "M6",
+      "N24",
+      "N25",
+      "O4",
+      "P10",
+      "P11",
+      "R6",
+      "R7",
+      "R8",
+      "S20",
+      "T11",
+      "V11",
+      "V12",
+      "V13",
+      "Y1",
+      "Y2"
     ],
     "Axi": [
       "A1",
@@ -13243,7 +13757,32 @@
       "Y1",
       "Y2",
       "Z1",
-      "Z2"
+      "Z2",
+      "A21",
+      "A22",
+      "A23",
+      "A24",
+      "A25",
+      "A27",
+      "B10",
+      "B13",
+      "C11",
+      "C12",
+      "C13",
+      "C14",
+      "D6",
+      "F6",
+      "G15",
+      "K13",
+      "K14",
+      "N14",
+      "N26",
+      "P10",
+      "S20",
+      "S21",
+      "S22",
+      "V14",
+      "Y3"
     ]
   },
   "blueprints": {
@@ -14761,6 +15300,60 @@
         },
         {
           "name": "Spinnerex String",
+          "isOld": false
+        }
+      ],
+      "Melica": [
+        {
+          "name": "Narin",
+          "isOld": false
+        },
+        {
+          "name": "Narin Neuroptics",
+          "isOld": false
+        },
+        {
+          "name": "Narin Chassis",
+          "isOld": false
+        },
+        {
+          "name": "Narin Systems",
+          "isOld": false
+        },
+        {
+          "name": "Nunchasa",
+          "isOld": false
+        },
+        {
+          "name": "Nunchasa Upper Limb",
+          "isOld": false
+        },
+        {
+          "name": "Nunchasa String",
+          "isOld": false
+        },
+        {
+          "name": "Nunchasa Grip",
+          "isOld": false
+        },
+        {
+          "name": "Nunchasa Lower Limb",
+          "isOld": false
+        },
+        {
+          "name": "Aksondol",
+          "isOld": false
+        },
+        {
+          "name": "Aksondol Barrel",
+          "isOld": false
+        },
+        {
+          "name": "Aksondol Receiver",
+          "isOld": false
+        },
+        {
+          "name": "Aksondol Link",
           "isOld": false
         }
       ]
@@ -19198,6 +19791,70 @@
         {
           "name": "Zylok prime",
           "isOld": false
+        },
+        {
+          "name": "Styanax Prime",
+          "isOld": false
+        },
+        {
+          "name": "Styanax Prime Neuroptics",
+          "isOld": false
+        },
+        {
+          "name": "Styanax Prime Chassis",
+          "isOld": false
+        },
+        {
+          "name": "Styanax Prime Systems",
+          "isOld": false
+        },
+        {
+          "name": "Citrine Prime",
+          "isOld": false
+        },
+        {
+          "name": "Citrine Prime Neuroptics",
+          "isOld": false
+        },
+        {
+          "name": "Citrine Prime Chassis",
+          "isOld": false
+        },
+        {
+          "name": "Citrine Prime Systems",
+          "isOld": false
+        },
+        {
+          "name": "Steflos Prime",
+          "isOld": false
+        },
+        {
+          "name": "Corufell Prime",
+          "isOld": false
+        },
+        {
+          "name": "Kullervo Prime",
+          "isOld": false
+        },
+        {
+          "name": "Kullervo Prime Neuroptics",
+          "isOld": false
+        },
+        {
+          "name": "Kullervo Prime Chassis",
+          "isOld": false
+        },
+        {
+          "name": "Kullervo Prime Systems",
+          "isOld": false
+        },
+        {
+          "name": "Rauta Prime",
+          "isOld": false
+        },
+        {
+          "name": "Vitrica Prime",
+          "isOld": false
         }
       ]
     },
@@ -19345,6 +20002,166 @@
         },
         {
           "name": "Undermind Whispers Cave Art",
+          "isOld": false
+        }
+      ]
+    },
+    "Pontis Tower": {
+      "Ryoku": [
+        {
+          "name": "Sirius & Orion",
+          "isOld": false
+        },
+        {
+          "name": "Sirius & Orion Neuroptics",
+          "isOld": false
+        },
+        {
+          "name": "Sirius & Orion Systems",
+          "isOld": false
+        },
+        {
+          "name": "Sirius & Orion Chassis",
+          "isOld": false
+        },
+        {
+          "name": "Pride",
+          "isOld": false
+        },
+        {
+          "name": "Pride Handle",
+          "isOld": false
+        },
+        {
+          "name": "Pride Blade",
+          "isOld": false
+        },
+        {
+          "name": "Wrath",
+          "isOld": false
+        },
+        {
+          "name": "Wrath Blade",
+          "isOld": false
+        },
+        {
+          "name": "Wrath Handle",
+          "isOld": false
+        },
+        {
+          "name": "Hunhow's Trinket",
+          "isOld": false
+        },
+        {
+          "name": "Jade's Victory Syandana",
+          "isOld": false
+        }
+      ]
+    },
+    "Tau": {
+      "Takkatamma": [
+        {
+          "name": "Brysko",
+          "isOld": false
+        },
+        {
+          "name": "Brysko Neuroptics",
+          "isOld": false
+        },
+        {
+          "name": "Brysko Chassis",
+          "isOld": false
+        },
+        {
+          "name": "Brysko Systems",
+          "isOld": false
+        }
+      ],
+      "Vyathan": [
+        {
+          "name": "Dabormu",
+          "isOld": false
+        },
+        {
+          "name": "Dabormu Handle",
+          "isOld": false
+        },
+        {
+          "name": "Dabormu Blade",
+          "isOld": false
+        },
+        {
+          "name": "Rain & Shine",
+          "isOld": false
+        },
+        {
+          "name": "Rain & Shine Right Gauntlet",
+          "isOld": false
+        },
+        {
+          "name": "Rain & Shine Left Gauntlet",
+          "isOld": false
+        },
+        {
+          "name": "Vondar",
+          "isOld": false
+        },
+        {
+          "name": "Vondar Barrel",
+          "isOld": false
+        },
+        {
+          "name": "Vondar Receiver",
+          "isOld": false
+        },
+        {
+          "name": "Vondar Stock",
+          "isOld": false
+        }
+      ],
+      "Chief Neressh": [
+        {
+          "name": "Kigah Signa",
+          "isOld": false
+        },
+        {
+          "name": "Sump Signa",
+          "isOld": false
+        },
+        {
+          "name": "Sump Warbanner Syandana",
+          "isOld": false
+        },
+        {
+          "name": "Sump Shawl Syandana",
+          "isOld": false
+        },
+        {
+          "name": "Skaut Prime Skin",
+          "isOld": false
+        },
+        {
+          "name": "Sclera Tint Eyedrops",
+          "isOld": false
+        }
+      ]
+    },
+    "Nightwave": {
+      "Cred Offerings": [
+        {
+          "name": "Nightwave",
+          "isOld": false
+        },
+        {
+          "name": "Nightwave Fuselage",
+          "isOld": false
+        },
+        {
+          "name": "Nightwave Engines",
+          "isOld": false
+        },
+        {
+          "name": "Nightwave Avionics",
           "isOld": false
         }
       ]
@@ -19501,7 +20318,11 @@
       "Mutalist Alad V Assassinate Key",
       "Riven Transmuter",
       "Veiled Riven Cipher",
-      "Rush Repair Drone"
+      "Rush Repair Drone",
+      "Clan Glyph Prism",
+      "Cryobell",
+      "Alliance Brawler Support",
+      "Alliance Ranger Support"
     ],
     "PRIME PARTS": [
       "Acceltra Prime Barrel",
@@ -19742,7 +20563,32 @@
       "Zylok Prime Barrel",
       "Kogake Prime Boot",
       "Zylok Prime Receiver",
-      "Kogake Prime Gauntlet"
+      "Kogake Prime Gauntlet",
+      "Styanax Prime Neuroptics",
+      "Styanax Prime Chassis",
+      "Styanax Prime Systems",
+      "Athodai Prime Barrel",
+      "Athodai Prime Receiver",
+      "Afentis Prime Barrel",
+      "Afentis Prime Blade",
+      "Afentis Prime Handle",
+      "Citrine Prime Neuroptics",
+      "Citrine Prime Chassis",
+      "Citrine Prime Systems",
+      "Steflos Prime Receiver",
+      "Steflos Prime Barrel",
+      "Steflos Prime Stock",
+      "Corufell Prime Stock",
+      "Corufell Prime Handle",
+      "Corufell Prime Receiver",
+      "Kullervo Prime Neuroptics",
+      "Kullervo Prime Chassis",
+      "Kullervo Prime Systems",
+      "Rauta Prime Receiver",
+      "Rauta Prime Barrel",
+      "Rauta Prime Stock",
+      "Vitrica Prime Blade",
+      "Vitrica Prime Handle"
     ],
     "PARTS": [
       "Damaged Necramech Engine",
@@ -19763,7 +20609,28 @@
       "Stropha Barrel",
       "Stropha Stock",
       "Stropha Blade",
-      "Stropha Receiver"
+      "Stropha Receiver",
+      "Pride Handle",
+      "Pride Blade",
+      "Wrath Blade",
+      "Wrath Handle",
+      "Nunchasa Upper Limb",
+      "Nunchasa String",
+      "Nunchasa Grip",
+      "Nunchasa Lower Limb",
+      "Aksondol Barrel",
+      "Aksondol Receiver",
+      "Aksondol Link",
+      "Dabormu Handle",
+      "Dabormu Blade",
+      "Rain & Shine Right Gauntlet",
+      "Rain & Shine Left Gauntlet",
+      "Vondar Barrel",
+      "Vondar Receiver",
+      "Vondar Stock",
+      "Nightwave Fuselage",
+      "Nightwave Engines",
+      "Nightwave Avionics"
     ],
     "FISH": [
       "Mawfish (Small)",
@@ -19920,7 +20787,9 @@
       "Eidolon  Zenurik Lens",
       "Lua  Zenurik Lens",
       "Gravimag",
-      "Elemental Vice"
+      "Elemental Vice",
+      "Riven Splicer",
+      "Sclera Tint Eyedrops"
     ],
     "STANDING RELATED": [
       "Exceptional Sentient Core",
@@ -19980,7 +20849,29 @@
       "Shrill Voca",
       "Bellow Voca",
       "Echo Voca",
-      "Universal Medallion"
+      "Universal Medallion",
+      "Crimson Talent",
+      "Emerald Talent",
+      "Entropic Kuva",
+      "Chimeric Distillate",
+      "Sentient Vitalizer",
+      "Universal Amniotika",
+      "Lastbloom Signet",
+      "Hydraulystic Fluid",
+      "Chips",
+      "Hive-Drowned Core",
+      "Distilled Lashali",
+      "Fornax Alliance Joker Card",
+      "Fornax Alliance Jack Card",
+      "Fornax Alliance Queen Card",
+      "Fornax Alliance King Card",
+      "Fornax Alliance Ace Card",
+      "Coleoptera Lashalus",
+      "Coprophage Feaster",
+      "Blattodea Skitter",
+      "Mantodea Imperatrix",
+      "Apexis Gouger",
+      "Vespidae Lashalus"
     ],
     "REFINED MINING RESOURCES": [
       "Auroxium Alloy",
@@ -20105,7 +20996,12 @@
         "Octavia Netrahymn",
         "Hildryn Sarcostema",
         "Dagath Voiddax",
-        "Qorvex Sarcophago"
+        "Qorvex Sarcophago",
+        "Oraxia Agamva Helmet",
+        "Citrine Heliotropia Helmet",
+        "Nokko Mycosec Helmet",
+        "Kullervo Ascophilia Helmet",
+        "Harrow Profitas Helmet"
       ],
       "WARFRAME": [
         "Chrome Drevni",
@@ -20289,7 +21185,11 @@
         "Hildryn Sarcostema",
         "Dagath Yhava",
         "Voruna Kuvael Drahkaanis",
-        "Citrine Celestis"
+        "Citrine Celestis",
+        "Kullervo Ascophilia Skin",
+        "Harrow Profitas Skin",
+        "Jade Coven Skin",
+        "Voruna Niou Skin"
       ],
       "SYANDANA": [
         "Ak-Sura",
@@ -20359,7 +21259,9 @@
         "Tenui",
         "Rhodora",
         "Xikonos",
-        "Gothica"
+        "Gothica",
+        "Reliquia Syandana",
+        "Niou Syandana"
       ],
       "WARFRAME ARMOR": [
         "Asakage Blade Of The Lotus",
@@ -20455,7 +21357,8 @@
         "Ninurta Claw",
         "Silicai Fist",
         "Whip Jotunheim",
-        "Arcosolium Arca Plasmor"
+        "Arcosolium Arca Plasmor",
+        "Heavy Blade Ignakk Skin"
       ],
       "SHIPS": [
         "Liset Hellkite",
@@ -20500,7 +21403,8 @@
         "Millennium Visor Diadem",
         "Choroid Oculus",
         "Eternalia Tower Oculus",
-        "Stygean Oculus"
+        "Stygean Oculus",
+        "Haemadys Mask"
       ],
       "ALL PLATFORMS": [
         "Tennogen Weapon Skin Bundle"
@@ -20574,6 +21478,13 @@
         "TennoGen Bundle LXV",
         "TennoGen Bundle LXVI",
         "TennoGen Bundle LXVII"
+      ],
+      "Signa": [
+        "Centurio Signa",
+        "Acheta Signa",
+        "Vermis Signa",
+        "Gothica Signa",
+        "Cykronox Signa"
       ]
     },
     "REMAINING COSMETICS": {
@@ -20728,7 +21639,16 @@
         "Roathe Gemini",
         "Voruna Medeina",
         "Lyon Gemini",
-        "Marie Gemini"
+        "Marie Gemini",
+        "Ryoku Gemini Skin",
+        "Vena Gemini Skin",
+        "Dante Tytonis Skin",
+        "Mesa Heirloom Skin",
+        "Baruuk Shaoshi Skin",
+        "Qorvex Basilica Skin",
+        "Banshee Threnodia Skin",
+        "Brysko Chimera Skin",
+        "Koumei Enshoujo Skin"
       ],
       "Weapons": [
         "Acceltra Caduceus",
@@ -21061,7 +21981,35 @@
         "Cychel Glaive",
         "Latron Solstice",
         "Shedu Day Of The Dead",
-        "Okina Day Of The Dead"
+        "Okina Day Of The Dead",
+        "Atomos Day Of The Dead",
+        "Noctua Lophos",
+        "Gallistrix Warfan Skin",
+        "Mesa Heirloom Regulators Skin",
+        "Rathan Sword & Shield Skin",
+        "Magistar Daybreak Skin",
+        "Bubonico Daybreak Skin",
+        "Kompressa Daybreak Skin",
+        "Mandonel Chythedra Skin",
+        "Neote Rapier Skin",
+        "Niveus Nepheri Skin",
+        "Niveus Dark Split-Sword Skin",
+        "Niveus Dark Dagger Skin",
+        "Niveus Dark Sword Skin",
+        "Niveus Paracesis Skin",
+        "Niveus Orvius Skin",
+        "Niveus Glaxion Skin",
+        "Niveus Quellor Skin",
+        "Vacis Amp Skin",
+        "Narissen Polearm Skin",
+        "Dazannah Nikana Skin",
+        "Dazannah Kunai Skin",
+        "Dazannah Staff Skin",
+        "Dazannah Bow Skin",
+        "Dazannah Hammer Skin",
+        "Dazannah Archgun Skin",
+        "Dazannah Glaive Skin",
+        "Dazannah Lever Rifle Skin"
       ],
       "Syandana": [
         "Abbera Prime",
@@ -21283,7 +22231,23 @@
         "Triodic Prime",
         "Broca Solstice",
         "Valdur's",
-        "Monarcierro Day Of The Dead"
+        "Monarcierro Day Of The Dead",
+        "Orion's Swaddle Syandana",
+        "Sirius' Swaddle Syandana",
+        "Lanex Prime Syandana",
+        "Globakk Syandana",
+        "Dax Daybreak Syandana",
+        "Durumi Syandana",
+        "Sphatika Prime Syandana",
+        "Garkulek Syandana",
+        "Dhampyre Syandana",
+        "Rainwalker Syandana",
+        "Malabou Syandana",
+        "Laenta Prime Syandana",
+        "Cleaving Glaive Two Tails Syandana",
+        "Cleaving Glaive Square Syandana",
+        "Sump Warbanner Syandana",
+        "Sump Shawl Syandana"
       ],
       "Armor": [
         "Etheria Shoulder Plates",
@@ -21673,7 +22637,27 @@
         "Grandis XVII Sporoi",
         "Grandis XVIII Kalika",
         "Grandis XIX Phloios",
-        "Grandis XX Perigone"
+        "Grandis XX Perigone",
+        "Daurus Prime Shoulder Plates",
+        "Daurus Prime Chest Plate",
+        "Daurus Prime Leg Plates",
+        "Opula Shoulder Armor",
+        "Opula Chest Armor",
+        "Opula Leg Armor",
+        "Tidon Shoulder Medallion",
+        "Tidon Chest Medallion",
+        "Tidon Leg Medallion",
+        "Contegorus Greaves",
+        "Contegorus Pauldrons",
+        "Contegorus Chest Plate",
+        "Rainwalker Shoulderpads",
+        "Fussami Arm Tassel",
+        "Fussami Chest Pendant",
+        "Fussami Leg Tassel",
+        "Kotinos Prime Pauldron",
+        "Kotinos Prime Chest Armor",
+        "Kotinos Prime Leg Armor",
+        "Sump Pauldrons"
       ],
       "Signa": [
         "Ember Heirloom",
@@ -21695,7 +22679,13 @@
         "Valkyr Heirloom",
         "Fumulo",
         "Kyzen",
-        "Karotic"
+        "Karotic",
+        "Mesa Heirloom Signa",
+        "Liania Signa",
+        "Isageum Signa",
+        "Conquera Cateura Signa",
+        "Kigah Signa",
+        "Sump Signa"
       ],
       "Helmets": [
         "Ash Locust",
@@ -21821,7 +22811,11 @@
         "Nekros Irkalla",
         "Oraxia Chelicera",
         "Nokko  Mycorrhiza",
-        "Uriel Asmodion"
+        "Uriel Asmodion",
+        "Styanax Prime Bare Helmet",
+        "Mesa Heirloom Helmet",
+        "Narin Baridegi Helmet",
+        "Brysko Quarryhunter Helmet"
       ],
       "Sugatra": [
         "Alumeti",
@@ -21876,7 +22870,12 @@
         "Tammpet",
         "Immortal Breathe",
         "Pyra Opula",
-        "Immortal Breath"
+        "Immortal Breath",
+        "Drippy Keychain Sugatra",
+        "Atomicycle Key Sugatra",
+        "Daman Daybreak Sugatra",
+        "Alumeti Prime Sugatra",
+        "Jack O'Naut Keychain Sugatra"
       ],
       "Color Pallets": [
         "Agony",
@@ -21941,7 +22940,9 @@
         "Prime Lacquer",
         "Rhino Heirloom",
         "Sanctum",
-        "Valkyr Heirloom"
+        "Valkyr Heirloom",
+        "Mesa Heirloom",
+        "Entropic Color Palette"
       ],
       "Materials": [
         "Amarast Facets",
@@ -22135,11 +23136,14 @@
         "Dragondance Sentinel Wings",
         "Taxon Day Of The Dead",
         "Vermillion Kavat Armor",
-        "Atmos Day Of The Dead",
         "Harka Kubrow Armor",
-        "Calaverite Sentinel Mask",
+        "Calaverita Sentinel Mask",
         "Calaverita Sentinel Tail",
-        "Calaverite Sentinel Wing"
+        "Calaverita Sentinel Wing",
+        "Gast Sentinel Mask",
+        "Gast Sentinel Wings",
+        "Gast Sentinel Tail",
+        "Laika Hound Skin"
       ],
       "Kaithe": [
         "Aebolg Tail",
@@ -22169,7 +23173,11 @@
         "Histornam Kaithe",
         "Aetigo Tail",
         "Histornam Tail",
-        "Psyacus Tail"
+        "Psyacus Tail",
+        "Sump Kaithe Skin",
+        "Dazannah Saddle",
+        "Dazannah Chamfron",
+        "Dazannah Tail"
       ],
       "Fur colors and patterns": [
         "Alchemy Black",
@@ -22619,7 +23627,17 @@
         "Atmosphor",
         "Star-Child Diadem",
         "Kayota Day Of The Dead",
-        "Tauron Prime Suit"
+        "Tauron Prime Suit",
+        "Kaneshell Atomicycle Jacket",
+        "Kaneshell Atomicycle Helmet",
+        "Kaneshell Atomicycle Leggings",
+        "Kaneshell Atomicycle Sleeves",
+        "Teisatz Oculus",
+        "Spinele Prime Facial Accessory",
+        "Spinele Prime Earpiece",
+        "Spinele Prime Oculus",
+        "Catulast Operator Sylket",
+        "Forelock Kaithetails"
       ],
       "Ship": [
         "Arclite Landing Craft",
@@ -22665,7 +23683,12 @@
         "Mantis Iridos",
         "Parallax Raya",
         "Scimitar Magus",
-        "Skaut Day Of The Dead"
+        "Skaut Day Of The Dead",
+        "Bladeswarm Liset Skin",
+        "Bloodfrenzy Liset Skin",
+        "Niveus Liset Skin",
+        "Liset Calaverita Skin",
+        "Skaut Prime Skin"
       ],
       "Bike": [
         "Finish Line Livery",
@@ -22750,7 +23773,15 @@
         "Purple Velocipod K-Drive",
         "White Velocipod K-Drive",
         "Iridos Voidrig Necramech",
-        "Phelonyx Parazon"
+        "Phelonyx Parazon",
+        "Mesa Heirloom Duster"
+      ],
+      "Pending Tennobaum — 6 January 2027": [
+        "Thornbak Solstice Skin",
+        "Kompressa Solstice Skin",
+        "Furax Solstice Skin",
+        "Sigma Solstice Armor Set",
+        "Mistelsprigg Signa"
       ]
     }
   },
@@ -24013,7 +25044,53 @@
       "Zephyr Tengu Dark",
       "Zephyr Tennobaum",
       "Zexiontat",
-      "Zxpfer"
+      "Zxpfer",
+      "Mesa Heirloom Glyph",
+      "Singing Lotus Community Glyph",
+      "TennoCon 2026 Glyph",
+      "Drippy Dog Days Glyph",
+      "DJ Shockwave Glyph",
+      "Absolute Cinema Glyph",
+      "Arthur In The Fridge Glyph",
+      "Chassis Glyph",
+      "Dump It Glyph",
+      "Kalymos Cone Glyph",
+      "Lotus Change of Plans Glyph",
+      "The Fablemaster Glyph",
+      "Morohime Ichigeki Glyph",
+      "Cedric Dawnsong Glyph",
+      "Commander Nach Glyph",
+      "Sanguina Kallisti Glyph",
+      "The Hekholder Glyph",
+      "Ixchel Balam Glyph",
+      "Lord Alan V Glyph",
+      "M.I.T.MIMIC Glyph",
+      "The Noodlecube Glyph",
+      "The Orodragon Glyph",
+      "Lord Reyland Kingsacre Glyph",
+      "Community Dog Days Kela De Thaym Glyph",
+      "Community Dog Days Rusalka Glyph",
+      "Community Dog Days Erra Glyph",
+      "Community Dog Days Executioner Garesh Glyph",
+      "Banshee Sonatus Glyph",
+      "Community Frost Glyph",
+      "Community Narin Glyph",
+      "Community Citrine Glyph",
+      "Community Octavia Glyph",
+      "Community Sevagoth Glyph",
+      "Arturos Vessel Glyph",
+      "Zioa Vessel Glyph",
+      "Neolyst Natah Glyph",
+      "Follie Coulrophobia Glyph",
+      "Voruna Prime Massacre Glyph",
+      "Conquera Glyph X",
+      "Carry The Fire with Sprite!",
+      "Styanax Prime Glyph - Bright",
+      "Styanax Prime Glyph - Dark",
+      "Citrine Prime Glyph - Bright",
+      "Citrine Prime Glyph - Dark",
+      "Kullervo Prime Glyph - Bright",
+      "Kullervo Prime Glyph - Dark"
     ],
     "OLD IMPOSSIBLE GLYPHS": [
       "-Chroma-Prime",
@@ -24426,7 +25503,24 @@
       "Zariman Lunaro Court",
       "Zariman Reliquary Drive",
       "Zariman Schoolyard",
-      "Zariman Serenity Levels"
+      "Zariman Serenity Levels",
+      "Pontis Tower Scene",
+      "Kuva Wytch Scene",
+      "Scoria's Angel Scene",
+      "Dominion of Höllvandeim Scene",
+      "Melica's Laboratory Scene",
+      "Yuvan Peak Scene",
+      "Glacial Laboratory Scene",
+      "Elder Rustgarden Scene",
+      "Manifold 90-BF Scene",
+      "Lastbloom Lounge Scene",
+      "Fornax Incubation Vault Scene",
+      "Fornax Trophy Vault Scene",
+      "Fornax Filtration Vault Scene",
+      "Thumper Graveyard Scene",
+      "Oasis of Hope Scene",
+      "Wartorn Perita Scene",
+      "Keepers of the Old Ways Scene"
     ],
     "SIGILS": [
       "2-For-1",
@@ -24727,7 +25821,17 @@
       "Wreath",
       "Wukong Qitian",
       "Zanuka",
-      "Zariman"
+      "Zariman",
+      "Mesa Heirloom Sigil",
+      "TennoCon 2026 Sigil",
+      "DJ Shockwave Sigil",
+      "Glacium Sigil",
+      "Taubound Sigil",
+      "Blockbuster Sigil",
+      "Celebrity Sigil",
+      "Curiosity Sigil",
+      "Headliner Sigil",
+      "Feature Sigil"
     ],
     "EPHEMERA": [
       "Aspirus",
@@ -24821,7 +25925,13 @@
       "Wirematrix",
       "Xianglong",
       "Zarina",
-      "Zygiella"
+      "Zygiella",
+      "Hunhullus Ephemera",
+      "Neviti Ephemera",
+      "Gangrim Ephemera",
+      "Belfri Ephemera",
+      "Seonang Ephemera",
+      "Conquera III Ephemera"
     ],
     "SUMDALI": [
       "Archimedean Eye",
@@ -24835,7 +25945,10 @@
       "True Master",
       "Unairu",
       "Vazarin",
-      "Zenurik"
+      "Zenurik",
+      "Niveus Sumdali",
+      "Cryobell Sumdali",
+      "Khadati Sumdali"
     ],
     "SIMULACRUM": [
       "Ambulas Arena",
@@ -24968,7 +26081,15 @@
       "Vazarin",
       "Verv",
       "Vitus",
-      "Zenurik"
+      "Zenurik",
+      "Epoch Operation Vessel Emblem"
+    ],
+    "PENDING TENNOBAUM — 6 JANUARY 2027": [
+      "Community Tennobaum Brysko Glyph",
+      "Community Tennobaum Forma Cookie Glyph",
+      "Community Tennobaum Albrecht Glyph",
+      "Community Tennobaum Gift Glyph",
+      "Community Tennobaum Larynde Glyph"
     ]
   },
   "decorations": {
@@ -25478,7 +26599,12 @@
       "Baro Ki-teer",
       "Hemocyte",
       "Protector Stalker",
-      "Sprodling"
+      "Sprodling",
+      "Drippy Floof",
+      "Neolyst Natah Floof",
+      "Valkyr Floof",
+      "Voruna Floof",
+      "Adis Floof Bloom"
     ],
     "Fish trophies": [
       "Mawfish",
@@ -25634,7 +26760,27 @@
       "Prime Vanguard",
       "Lyon Allard Community",
       "Marie Leroux Community",
-      "Roathe And Uriel Community"
+      "Roathe And Uriel Community",
+      "Orion Alone Display",
+      "Sirius Alone Display",
+      "Stay Together Display",
+      "Relationship Goals Poster",
+      "Cloning 101 Poster",
+      "Constellations Fusion Display",
+      "Verminia Cosplay Community Display",
+      "TennoCon 2026 Display",
+      "Sirius vs. Orion Poster",
+      "Conquera Cateura Frame Display",
+      "Conquera Voruna Community Display",
+      "Conquera Valkyr Community Display",
+      "Conquera 2026 Community Display",
+      "Movember Sirius and Orion Community Display",
+      "Movember Shopkeep Moustache Display Frame",
+      "Movember Tusker Moustache Display Frame",
+      "Movember Master Moustache Display Frame",
+      "Uriel Mural",
+      "Excalibur Mural",
+      "Brothers In Arms Prime Display"
     ],
     "Prex": [
       "Ash",
@@ -25681,7 +26827,11 @@
       "Valkyr Heirloom",
       "Oraxia",
       "Nokko",
-      "Uriel"
+      "Uriel",
+      "Sirius & Orion",
+      "Mesa Heirloom",
+      "Narin",
+      "Brysko"
     ],
     "Mastery Slates": [
       "Rank 1",
@@ -25740,7 +26890,8 @@
       "Lua",
       "Kuva Fortress",
       "The Zariman",
-      "Duviri"
+      "Duviri",
+      "The Steel Path: Railjack"
     ],
     "Tenets": [
       "Humble Beginnings",
@@ -25798,7 +26949,13 @@
       "Grineer Fury",
       "Swazdo-Lah",
       "Kuva Queens",
-      "Prime Gaming Verv Sentrex"
+      "Prime Gaming Verv Sentrex",
+      "Cleaving Glaive Blazon Stencil",
+      "Cleaving Glaive Scrawl Stencil",
+      "Cleaving Glaive The Old Ways Stencil",
+      "Sump Kigah Stencil",
+      "Sump War Scrawl Stencil",
+      "Sump Raid Stencil"
     ],
     "Vignette": [
       "Aquarium",
@@ -25871,7 +27028,11 @@
       "M-09 Efervon Tank",
       "Scuttler",
       "Merulina Prime",
-      "Domestik Ki'teer (Lavender Ice)"
+      "Domestik Ki'teer (Lavender Ice)",
+      "Bloodfrenzy Domestik Drone",
+      "Bladeswarm Domestik Drone",
+      "Domestik Daybreak Drone",
+      "Kastellan Domestik Drone"
     ],
     "Plants": [
       "Autumnal Bonsai",
@@ -26236,7 +27397,16 @@
       "Festive Cychel Glaive Ornament",
       "Festive Domestik Ornament",
       "Star Days Circle Frame",
-      "Star Days Square Frame"
+      "Star Days Square Frame",
+      "Twin Bassinet Decoration",
+      "Tharros & Axios Prime Decoration",
+      "Submeower Decoration",
+      "Icebound Neote Decoration",
+      "Prismatic Gem Prime Decoration",
+      "Brysko's Hat Decoration",
+      "Three-Eyed Jester Decoration",
+      "Portau Table Decoration",
+      "Glyph Display"
     ],
     "Tennocon Locked": [
       "Grineer Security Display",
@@ -26262,6 +27432,71 @@
       "Lotus (2023 tennocon)",
       "Tennocon 2024 Display",
       "Tennocon 2023 Display"
+    ],
+    "Fables & Frontiers": [
+      "Fables & Frontiers Dice Set Decoration",
+      "Mimic Origami Decoration",
+      "Origami Crane Game Piece Decoration",
+      "Origami Dragon Game Piece Decoration",
+      "Origami Gargoyle Game Piece Decoration",
+      "Origami Lotus Game Piece Decoration",
+      "Fablemaster's Character Sheet Poster",
+      "Morohime Ichigeki Character Sheet Poster",
+      "Cedric Dawnsong Character Sheet Poster",
+      "Sanguina Kallisti Character Sheet Poster",
+      "Fablemaster Poster",
+      "Morohime Ichigeki Poster",
+      "Cedric Dawnsong Poster",
+      "Fables & Frontiers: Running Late Adventure Poster",
+      "Sanguina Kallisti Poster",
+      "Ixchel Balam Poster",
+      "Lord Reyland Kingsacre Poster",
+      "Ixchel Balam Character Sheet Poster",
+      "On-lyne Running Late Promo Poster",
+      "On-lyne Running Late Album Cover Display",
+      "Lord Reyland Kingsacre Character Sheet Poster"
+    ],
+    "Tethyan Parchment": [
+      {
+        "id": "/Lotus/Types/Items/ShipDecos/NarinPoem/NarinPoemA",
+        "name": "Tethyan Parchment Tatter",
+        "detail": "Piece A"
+      },
+      {
+        "id": "/Lotus/Types/Items/ShipDecos/NarinPoem/NarinPoemB",
+        "name": "Tethyan Parchment Tatter",
+        "detail": "Piece B"
+      },
+      {
+        "id": "/Lotus/Types/Items/ShipDecos/NarinPoem/NarinPoemC",
+        "name": "Tethyan Parchment Tatter",
+        "detail": "Piece C"
+      },
+      {
+        "id": "/Lotus/Types/Items/ShipDecos/NarinPoem/NarinPoemD",
+        "name": "Tethyan Parchment Tatter",
+        "detail": "Piece D"
+      },
+      {
+        "id": "/Lotus/Types/Items/ShipDecos/NarinPoem/NarinPoemE",
+        "name": "Tethyan Parchment Tatter",
+        "detail": "Piece E"
+      },
+      {
+        "id": "/Lotus/Types/Items/ShipDecos/NarinPoem/NarinPoemF",
+        "name": "Tethyan Parchment Tatter",
+        "detail": "Piece F"
+      },
+      {
+        "id": "/Lotus/Types/Items/ShipDecos/NarinPoem/NarinPoemG",
+        "name": "Tethyan Parchment Tatter",
+        "detail": "Piece G"
+      },
+      {
+        "id": "/Lotus/Types/Items/ShipDecos/NarinPoem/NarinPoemH",
+        "name": "Tethyan Parchment Tatter",
+        "detail": "Piece H"
+      }
     ]
   },
   "codex": {
@@ -27815,7 +29050,28 @@
       "Lullaby of the Manifold",
       "Angels Requiem",
       "Final Ascent",
-      "Lua's Prey Login Music"
+      "Lua's Prey Login Music",
+      "Celestial Clash",
+      "Scared Light",
+      "Yareli Prime Theme \"Waverider\"",
+      "A Byte-Sized Adventure",
+      "What Fables Are Made Of",
+      "Running Late",
+      "Neote's Dance",
+      "Ice Speaker",
+      "Devourer",
+      "Iron Hand",
+      "Dream",
+      "Two Bullets in the Chamber",
+      "View From the Top",
+      "Lullaby of the Hunra",
+      "Jokers Wild",
+      "Nobody",
+      "Lifeline",
+      "The Charm",
+      "Hypnotic Minds",
+      "The Hunt",
+      "Sump"
     ],
     "FRAME FIGHTER": [
       "Ash",
@@ -27875,7 +29131,11 @@
       "Nova",
       "Styanax",
       "Voruna",
-      "Temple"
+      "Temple",
+      "Sirius & Orion",
+      "Mesa Heirloom",
+      "Narin",
+      "Brysko"
     ]
   },
   "market": {
@@ -27908,7 +29168,16 @@
       "The Crisscross",
       "Can't Touch This",
       "Lone Ranger",
-      "Dog Days Flow"
+      "Dog Days Flow",
+      "Ryoku Gemini Emote",
+      "Vena Gemini Emote",
+      "Strong United",
+      "TennoCon 2026 Emote",
+      "Come Here Emote",
+      "Daybreak Emote",
+      "Kalsawi Emote",
+      "Brysko Chimera Emote",
+      "Plat Flip Emote"
     ],
     "Animations": [
       "Ash Agile",
@@ -28070,7 +29339,8 @@
       "Nidus",
       "Orokin",
       "Stalker",
-      "Tenno"
+      "Tenno",
+      "Drippy UI Theme"
     ],
     "Backgound": [
       "Conquera",
@@ -28085,7 +29355,8 @@
       "Corpus",
       "Deadlock",
       "Grineer",
-      "Stalker"
+      "Stalker",
+      "Drippy UI Background"
     ],
     "Sounds": [
       "Legacy",
@@ -28452,7 +29723,6 @@
       "From out of the sun",
       "Riven Limit (180)",
       "Lich Capture Limit (150)",
-      "Max Loadout slots (20 purchased)",
       "Lancer",
       "Anti Moa",
       "Arid Eviscerator",
@@ -28621,7 +29891,50 @@
       "Unlocked Elite Deep Archimeda",
       "Unlocked Elite Temporal Archimedea",
       "Max MR Currently?",
-      "Completed Current Kim Chats"
+      "Completed Current Kim Chats",
+      "Fornax Alliance",
+      "Cleaving Glaive"
+    ],
+    "RAILJACK CREW": [
+      "Vena",
+      "Ryoku",
+      "Latrox Une",
+      "Jarka Lar"
+    ],
+    "PERMANENT PROGRESSION": [
+      "Fables & Frontiers: Running Late"
+    ],
+    "TAU COMPLETION": [
+      "Fornax — Normal Star Chart",
+      "Perita — Normal Star Chart",
+      "Fornax — Steel Path Star Chart",
+      "Perita — Steel Path Star Chart",
+      "Scandal at the Lastbloom",
+      "The Hauler's Debt",
+      "The First Block"
+    ],
+    "FORNAX ANTE": [
+      "Lastbloom Lounge — Ante 1",
+      "Lastbloom Lounge — Ante 2",
+      "Lastbloom Lounge — Ante 3",
+      "Lastbloom Lounge — Ante 4",
+      "Lastbloom Lounge — Ante 5",
+      "Lastbloom Lounge — Final Upgrade",
+      "Manifold 90-BF — Ante 1",
+      "Manifold 90-BF — Ante 2",
+      "Manifold 90-BF — Ante 3",
+      "Manifold 90-BF — Ante 4",
+      "Manifold 90-BF — Ante 5",
+      "Manifold 90-BF — Final Upgrade",
+      "Elder Rustgarden — Ante 1",
+      "Elder Rustgarden — Ante 2",
+      "Elder Rustgarden — Ante 3",
+      "Elder Rustgarden — Ante 4",
+      "Elder Rustgarden — Ante 5",
+      "Elder Rustgarden — Final Upgrade"
+    ],
+    "ACCOUNT CAPACITY": [
+      "Max Loadout slots (36 purchased)"
     ]
   },
   "bigGoals": [
@@ -28692,6 +30005,12 @@
       "date": "2026-06-19",
       "description": "Jade Shadows & Update 43 Content",
       "details": "New content additions:\n- Warframes: Styanax Prime; Sirius & Orion as a dual-frame entry with shared shard/tau columns and separate build tracking\n- Incarnon: Week 9 rotation added (Stug, Vectis, Obex, Destreza, Ballistica)\n- Arcanes: Sculptor, Compression, Assimilation, Cryogenic\n- Mods: Kumihimo Loading, Rhythm Guard, Reroot Rampage, Noctua Swarm (Warframe Augments)\n- Gear: War Prime added\n- Honoria: Pontis Tower section (8 titles); Make Your Own Fate event title (Gift of the Lotus Alert)\n- Cosmetics: Syndir and Viserakta ephemera; Jade's Victory syandana; Bladeswarm weapon skins (Braton, Karyst, Kunai, Vectis); Bloodfrenzy weapon skins (Ballistica, Nagantaka, Venka)\n- Signas: Kyzen and Karotic added\n- Removed: Scan Screenshot page"
+    },
+    {
+      "version": "v1.10",
+      "date": "2026-12-10",
+      "description": "Confirmed content through Tau 45.0.1",
+      "details": "Verified June omissions and updates through Tau; new gear, crafting collections, relics, Mods, Arcanes, Honoria, cosmetics and tasks. Rank-5 Magus Phase support; distinct Tethyan Tatter IDs; era-specific relic keys; shared Sirius & Orion Mastery/Lens. Existing progress migrates on load and import; pre-update browser state is retained for recovery. Unverified content and bonus values remain excluded."
     }
   ],
   "modularGear": {

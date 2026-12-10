@@ -505,7 +505,12 @@
     "Baro Ki-teer",
     "Hemocyte",
     "Protector Stalker",
-    "Sprodling"
+    "Sprodling",
+    "Drippy Floof",
+    "Neolyst Natah Floof",
+    "Valkyr Floof",
+    "Voruna Floof",
+    "Adis Floof Bloom"
   ],
   "Fish trophies": [
     "Mawfish",
@@ -661,7 +666,27 @@
     "Prime Vanguard",
     "Lyon Allard Community",
     "Marie Leroux Community",
-    "Roathe And Uriel Community"
+    "Roathe And Uriel Community",
+    "Orion Alone Display",
+    "Sirius Alone Display",
+    "Stay Together Display",
+    "Relationship Goals Poster",
+    "Cloning 101 Poster",
+    "Constellations Fusion Display",
+    "Verminia Cosplay Community Display",
+    "TennoCon 2026 Display",
+    "Sirius vs. Orion Poster",
+    "Conquera Cateura Frame Display",
+    "Conquera Voruna Community Display",
+    "Conquera Valkyr Community Display",
+    "Conquera 2026 Community Display",
+    "Movember Sirius and Orion Community Display",
+    "Movember Shopkeep Moustache Display Frame",
+    "Movember Tusker Moustache Display Frame",
+    "Movember Master Moustache Display Frame",
+    "Uriel Mural",
+    "Excalibur Mural",
+    "Brothers In Arms Prime Display"
   ],
   "Prex": [
     "Ash",
@@ -708,7 +733,11 @@
     "Valkyr Heirloom",
     "Oraxia",
     "Nokko",
-    "Uriel"
+    "Uriel",
+    "Sirius & Orion",
+    "Mesa Heirloom",
+    "Narin",
+    "Brysko"
   ],
   "Mastery Slates": [
     "Rank 1",
@@ -767,7 +796,8 @@
     "Lua",
     "Kuva Fortress",
     "The Zariman",
-    "Duviri"
+    "Duviri",
+    "The Steel Path: Railjack"
   ],
   "Tenets": [
     "Humble Beginnings",
@@ -825,7 +855,13 @@
     "Grineer Fury",
     "Swazdo-Lah",
     "Kuva Queens",
-    "Prime Gaming Verv Sentrex"
+    "Prime Gaming Verv Sentrex",
+    "Cleaving Glaive Blazon Stencil",
+    "Cleaving Glaive Scrawl Stencil",
+    "Cleaving Glaive The Old Ways Stencil",
+    "Sump Kigah Stencil",
+    "Sump War Scrawl Stencil",
+    "Sump Raid Stencil"
   ],
   "Vignette": [
     "Aquarium",
@@ -898,7 +934,11 @@
     "M-09 Efervon Tank",
     "Scuttler",
     "Merulina Prime",
-    "Domestik Ki'teer (Lavender Ice)"
+    "Domestik Ki'teer (Lavender Ice)",
+    "Bloodfrenzy Domestik Drone",
+    "Bladeswarm Domestik Drone",
+    "Domestik Daybreak Drone",
+    "Kastellan Domestik Drone"
   ],
   "Plants": [
     "Autumnal Bonsai",
@@ -1263,7 +1303,16 @@
     "Festive Cychel Glaive Ornament",
     "Festive Domestik Ornament",
     "Star Days Circle Frame",
-    "Star Days Square Frame"
+    "Star Days Square Frame",
+    "Twin Bassinet Decoration",
+    "Tharros & Axios Prime Decoration",
+    "Submeower Decoration",
+    "Icebound Neote Decoration",
+    "Prismatic Gem Prime Decoration",
+    "Brysko's Hat Decoration",
+    "Three-Eyed Jester Decoration",
+    "Portau Table Decoration",
+    "Glyph Display"
   ],
   "Tennocon Locked": [
     "Grineer Security Display",
@@ -1289,5 +1338,70 @@
     "Lotus (2023 tennocon)",
     "Tennocon 2024 Display",
     "Tennocon 2023 Display"
+  ],
+  "Fables & Frontiers": [
+    "Fables & Frontiers Dice Set Decoration",
+    "Mimic Origami Decoration",
+    "Origami Crane Game Piece Decoration",
+    "Origami Dragon Game Piece Decoration",
+    "Origami Gargoyle Game Piece Decoration",
+    "Origami Lotus Game Piece Decoration",
+    "Fablemaster's Character Sheet Poster",
+    "Morohime Ichigeki Character Sheet Poster",
+    "Cedric Dawnsong Character Sheet Poster",
+    "Sanguina Kallisti Character Sheet Poster",
+    "Fablemaster Poster",
+    "Morohime Ichigeki Poster",
+    "Cedric Dawnsong Poster",
+    "Fables & Frontiers: Running Late Adventure Poster",
+    "Sanguina Kallisti Poster",
+    "Ixchel Balam Poster",
+    "Lord Reyland Kingsacre Poster",
+    "Ixchel Balam Character Sheet Poster",
+    "On-lyne Running Late Promo Poster",
+    "On-lyne Running Late Album Cover Display",
+    "Lord Reyland Kingsacre Character Sheet Poster"
+  ],
+  "Tethyan Parchment": [
+    {
+      "id": "/Lotus/Types/Items/ShipDecos/NarinPoem/NarinPoemA",
+      "name": "Tethyan Parchment Tatter",
+      "detail": "Piece A"
+    },
+    {
+      "id": "/Lotus/Types/Items/ShipDecos/NarinPoem/NarinPoemB",
+      "name": "Tethyan Parchment Tatter",
+      "detail": "Piece B"
+    },
+    {
+      "id": "/Lotus/Types/Items/ShipDecos/NarinPoem/NarinPoemC",
+      "name": "Tethyan Parchment Tatter",
+      "detail": "Piece C"
+    },
+    {
+      "id": "/Lotus/Types/Items/ShipDecos/NarinPoem/NarinPoemD",
+      "name": "Tethyan Parchment Tatter",
+      "detail": "Piece D"
+    },
+    {
+      "id": "/Lotus/Types/Items/ShipDecos/NarinPoem/NarinPoemE",
+      "name": "Tethyan Parchment Tatter",
+      "detail": "Piece E"
+    },
+    {
+      "id": "/Lotus/Types/Items/ShipDecos/NarinPoem/NarinPoemF",
+      "name": "Tethyan Parchment Tatter",
+      "detail": "Piece F"
+    },
+    {
+      "id": "/Lotus/Types/Items/ShipDecos/NarinPoem/NarinPoemG",
+      "name": "Tethyan Parchment Tatter",
+      "detail": "Piece G"
+    },
+    {
+      "id": "/Lotus/Types/Items/ShipDecos/NarinPoem/NarinPoemH",
+      "name": "Tethyan Parchment Tatter",
+      "detail": "Piece H"
+    }
   ]
 }

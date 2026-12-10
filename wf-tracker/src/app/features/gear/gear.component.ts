@@ -52,6 +52,7 @@ import { TrackerCellSub } from '../../shared/components/tracker-table/tracker-ta
                 [columns]="sectionActiveColumns(section.key)"
                 [rows]="toRows(section.items)"
                 [checkedFn]="checkedFn"
+                [disabledCellFn]="disabledCellFn"
                 [notesFn]="notesFn"
                 [setNoteFn]="setNoteFn"
                 (toggle)="toggleItem($event.rowName, $event.colKey, $event.subKey)"
@@ -112,6 +113,9 @@ export class GearComponent {
     }
     return { completed, total };
   });
+
+  readonly disabledCellFn = (name: string, col: string) => col === 'mastery' &&
+    this.gearSections().some(section => section.items.some(item => item.name === name && item.mastery === false));
 
   readonly checkedFn = (rowName: string, colKey: string, subKey?: string) => this.isChecked(subKey ?? rowName, colKey);
   readonly notesFn = (rowName: string) => this.tracker.getText(`gear:${rowName}:note`);
@@ -243,6 +247,7 @@ export class GearComponent {
       let total = 0, completed = 0;
       for (const item of regularItems) {
         for (const col of activeCols) {
+          if (col.key === 'mastery' && item.mastery === false) continue;
           total++;
           if (this.isChecked(item.name, col.key)) completed++;
         }
@@ -255,7 +260,7 @@ export class GearComponent {
     }
 
     const upgradeCols = activeCols.filter(c => c.key !== 'mastery').map(c => c.key);
-    const result = countGearSection(regularItems.map(i => i.name), upgradeCols, (n, col) => this.isChecked(n, col));
+    const result = countGearSection(regularItems.map(i => i.name), upgradeCols, (n, col) => this.isChecked(n, col), n => regularItems.find(i => i.name === n)?.mastery !== false);
     for (const item of dualItems) {
       const r = countDualFrameItem(item.name, item.dualNames!, item.sharedColumns ?? [], sectionColKeys, (n, col) => this.isChecked(n, col));
       result.completed += r.completed; result.total += r.total;

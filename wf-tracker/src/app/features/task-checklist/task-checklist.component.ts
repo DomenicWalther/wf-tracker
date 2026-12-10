@@ -200,7 +200,7 @@ import { TaskChecklistService, SECTIONS, TaskSection, Task } from '../../core/se
       margin: -8px 0 20px;
       font-style: italic;
     }
-    .hint-dim { opacity: 0.65; margin-left: 6px; }
+    .hint-dim { color: var(--color-text-muted); margin-left: 6px; }
 
     /* ── Quick Notes ── */
     .notes-section {
@@ -245,7 +245,7 @@ import { TaskChecklistService, SECTIONS, TaskSection, Task } from '../../core/se
       resize: vertical;
       outline: none;
     }
-    .notes-textarea::placeholder { color: var(--color-text-muted); opacity: 0.5; }
+    .notes-textarea::placeholder { color: var(--color-text-muted); opacity: 1; }
     .notes-textarea:focus { background: color-mix(in srgb, var(--color-surface2) 50%, transparent); }
 
     /* ── Section ── */
@@ -334,7 +334,7 @@ import { TaskChecklistService, SECTIONS, TaskSection, Task } from '../../core/se
     }
     .task-item:last-child { border-bottom: none; }
     .task-item:hover { background: var(--color-surface2); }
-    .task-item.task-done { opacity: 0.5; }
+    .task-item.task-done { color: var(--color-text-muted); }
 
     .task-label {
       display: flex;
@@ -370,12 +370,11 @@ import { TaskChecklistService, SECTIONS, TaskSection, Task } from '../../core/se
     .task-meta {
       font-size: 10px;
       color: var(--color-text-muted);
-      opacity: 0.75;
     }
 
     .task-prereq {
       font-size: 10px;
-      color: #8a6a30;
+      color: var(--color-gold-light);
       background: #1e1a10;
       border: 1px solid #3a3010;
       padding: 1px 6px;
@@ -392,12 +391,13 @@ import { TaskChecklistService, SECTIONS, TaskSection, Task } from '../../core/se
       padding: 4px 10px;
       cursor: pointer;
       opacity: 0;
-      transition: opacity 0.15s, color 0.15s;
+      transition: color 0.15s;
       white-space: nowrap;
     }
     .task-item:hover .hide-btn,
-    .group-header:hover .hide-btn { opacity: 1; }
-    .hide-btn:hover { color: #c06060; opacity: 1; }
+    .group-header:hover .hide-btn,
+    .hide-btn:focus-visible { opacity: 1; }
+    .hide-btn:hover { color: #dc8282; opacity: 1; }
 
     /* ── Parent / group row ── */
     .group-item { border-bottom: 1px solid var(--color-border); }

@@ -1,3 +1,5 @@
+import { CONTENT_HONORIA_SECTIONS } from './content-honoria';
+
 export interface HonoriaItem {
   id: string;
   name: string;
@@ -274,11 +276,13 @@ export const SECTIONS: HonoriaSection[] = [
     items: [
       { id: '', name: 'Of Golden Valor',    location: '80 Marks of Valiance (Operation: Blood of Perita)' },
       { id: '', name: 'Shadow Conservator', location: '200 Nightmare Tatters (Operation: Atramentum)' },
-      { id: '', name: 'Make Your Own Fate', location: 'Gift of the Lotus Alert' },
+      { id: '', name: 'Make Your Own Fate', location: "Little Duck — Exotic Goods (formerly Gift of the Lotus Alert)" },
       { id: '', name: 'Volatile Mote',      location: '100 Volatile Motes (Operation: Belly of the Beast)' },
     ],
   },
 ];
+
+SECTIONS.push(...CONTENT_HONORIA_SECTIONS);
 
 // Assign stable IDs once at module load
 for (const sec of SECTIONS) {

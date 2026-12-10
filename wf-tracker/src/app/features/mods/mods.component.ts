@@ -14,7 +14,7 @@ const CATEGORY_ORDER = [
   'Primary', 'Primary Augment',
   'Secondary', 'Secondary Augment',
   'Melee', 'Melee Augment', 'Stance',
-  'Companion',
+  'Parazon', 'Companion',
   'Archwing', 'Archwing Augment',
   'Necramech', 'K-Drive', 'Railjack',
   'Conclave', 'Conclave Augment',

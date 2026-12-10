@@ -1090,7 +1090,7 @@
     "category": "Warframe Augment"
   },
   {
-    "name": "Resonating Quake",
+    "name": "Gaseous Quake",
     "maxRank": 3,
     "category": "Warframe Augment"
   },
@@ -6325,7 +6325,7 @@
     "category": "K-Drive"
   },
   {
-    "name": "Sonic Fracture",
+    "name": "Sonic Siphon",
     "maxRank": 3,
     "category": "Warframe Augment"
   },
@@ -7463,5 +7463,200 @@
     "name": "Ward Recovery",
     "maxRank": 3,
     "category": "Conclave Augment"
+  },
+  {
+    "name": "Sensate Rounds",
+    "maxRank": 5,
+    "category": "Primary"
+  },
+  {
+    "name": "Sensate Shell",
+    "maxRank": 5,
+    "category": "Primary"
+  },
+  {
+    "name": "Sensate Shot",
+    "maxRank": 5,
+    "category": "Secondary"
+  },
+  {
+    "name": "Sensate Strike",
+    "maxRank": 5,
+    "category": "Melee"
+  },
+  {
+    "name": "Sensate Claws",
+    "maxRank": 5,
+    "category": "Companion"
+  },
+  {
+    "name": "Sensate Edge",
+    "maxRank": 5,
+    "category": "Archwing"
+  },
+  {
+    "name": "Sensate Barrel",
+    "maxRank": 5,
+    "category": "Archwing"
+  },
+  {
+    "name": "Regenerating Vitality",
+    "maxRank": 10,
+    "category": "Warframe"
+  },
+  {
+    "name": "Evasive Recovery",
+    "maxRank": 5,
+    "category": "Warframe"
+  },
+  {
+    "name": "Essence Siphon",
+    "maxRank": 0,
+    "category": "Parazon"
+  },
+  {
+    "name": "Detonation Injector",
+    "maxRank": 0,
+    "category": "Parazon"
+  },
+  {
+    "name": "Elemental Focus",
+    "maxRank": 5,
+    "category": "Aura"
+  },
+  {
+    "name": "Sentient Training",
+    "maxRank": 5,
+    "category": "Aura"
+  },
+  {
+    "name": "Kinbound Hornet Strike",
+    "maxRank": 10,
+    "category": "Secondary"
+  },
+  {
+    "name": "Kinbound Gunslinger",
+    "maxRank": 10,
+    "category": "Secondary"
+  },
+  {
+    "name": "Focus Fire",
+    "maxRank": 5,
+    "category": "Primary"
+  },
+  {
+    "name": "Overkill",
+    "maxRank": 5,
+    "category": "Primary"
+  },
+  {
+    "name": "Crack Shot",
+    "maxRank": 5,
+    "category": "Secondary"
+  },
+  {
+    "name": "Exploitation",
+    "maxRank": 3,
+    "category": "Primary"
+  },
+  {
+    "name": "Point Attraction",
+    "maxRank": 3,
+    "category": "Primary"
+  },
+  {
+    "name": "Death Sender",
+    "maxRank": 3,
+    "category": "Primary"
+  },
+  {
+    "name": "Final Mercy",
+    "maxRank": 3,
+    "category": "Secondary"
+  },
+  {
+    "name": "Caustic Trigger",
+    "maxRank": 3,
+    "category": "Primary"
+  },
+  {
+    "name": "Caustic Ravage",
+    "maxRank": 3,
+    "category": "Primary"
+  },
+  {
+    "name": "Caustic Scope",
+    "maxRank": 3,
+    "category": "Secondary"
+  },
+  {
+    "name": "Caustic Reach",
+    "maxRank": 3,
+    "category": "Melee"
+  },
+  {
+    "name": "Caustic Furor",
+    "maxRank": 3,
+    "category": "Companion"
+  },
+  {
+    "name": "Caustic Edge",
+    "maxRank": 3,
+    "category": "Archwing"
+  },
+  {
+    "name": "Caustic Ammo Chain",
+    "maxRank": 3,
+    "category": "Archwing"
+  },
+  {
+    "name": "Rakhali's Charge",
+    "maxRank": 3,
+    "category": "Warframe Augment"
+  },
+  {
+    "name": "Redline Barrage",
+    "maxRank": 3,
+    "category": "Warframe Augment"
+  },
+  {
+    "name": "Undying Rampage",
+    "maxRank": 3,
+    "category": "Warframe Augment"
+  },
+  {
+    "name": "Blazing Glory",
+    "maxRank": 3,
+    "category": "Warframe Augment"
+  },
+  {
+    "name": "Overpressured Rounds",
+    "maxRank": 5,
+    "category": "Primary Augment"
+  },
+  {
+    "name": "Prototype Shock Coils",
+    "maxRank": 5,
+    "category": "Primary Augment"
+  },
+  {
+    "name": "Brood's Oversurge",
+    "maxRank": 3,
+    "category": "Warframe Augment"
+  },
+  {
+    "name": "Cold Front",
+    "maxRank": 3,
+    "category": "Warframe Augment"
+  },
+  {
+    "name": "Gastroparesis",
+    "maxRank": 3,
+    "category": "Warframe Augment"
+  },
+  {
+    "name": "Infernum",
+    "maxRank": 3,
+    "category": "Warframe Augment"
   }
 ]

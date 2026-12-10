@@ -58,5 +58,11 @@
     "date": "2026-06-19",
     "description": "Jade Shadows & Update 43 Content",
     "details": "New content additions:\n- Warframes: Styanax Prime; Sirius & Orion as a dual-frame entry with shared shard/tau columns and separate build tracking\n- Incarnon: Week 9 rotation added (Stug, Vectis, Obex, Destreza, Ballistica)\n- Arcanes: Sculptor, Compression, Assimilation, Cryogenic\n- Mods: Kumihimo Loading, Rhythm Guard, Reroot Rampage, Noctua Swarm (Warframe Augments)\n- Gear: War Prime added\n- Honoria: Pontis Tower section (8 titles); Make Your Own Fate event title (Gift of the Lotus Alert)\n- Cosmetics: Syndir and Viserakta ephemera; Jade's Victory syandana; Bladeswarm weapon skins (Braton, Karyst, Kunai, Vectis); Bloodfrenzy weapon skins (Ballistica, Nagantaka, Venka)\n- Signas: Kyzen and Karotic added\n- Removed: Scan Screenshot page"
+  },
+  {
+    "version": "v1.10",
+    "date": "2026-12-10",
+    "description": "Confirmed content through Tau 45.0.1",
+    "details": "Verified June omissions and updates through Tau; new gear, crafting collections, relics, Mods, Arcanes, Honoria, cosmetics and tasks. Rank-5 Magus Phase support; distinct Tethyan Tatter IDs; era-specific relic keys; shared Sirius & Orion Mastery/Lens. Existing progress migrates on load and import; pre-update browser state is retained for recovery. Unverified content and bonus values remain excluded."
   }
 ]

@@ -7,7 +7,7 @@
   --color-surface3: #212121;
   --color-border: #282828;
 
-  --color-accent: #a07830;
+  --color-accent: #b08a42;
   --color-accent-light: #c49a50;
 
   /* backward-compat aliases — used by components not yet migrated */
@@ -15,8 +15,8 @@
   --color-gold-light: var(--color-accent-light);
 
   --color-text: #c8bfaa;
-  --color-text-dim: #8a8070;
-  --color-text-muted: #5a5448;
+  --color-text-dim: #b5aa98;
+  --color-text-muted: #9b9283;
 
   --color-green: #3d9e68;
   --color-red: #c04848;

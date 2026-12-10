@@ -1,3 +1,8 @@
+import { collectionGroupReleased } from '../../../core/config/content-availability';
+import { relicKey } from '../../../core/utils/relic-key';
+import { collectionId, collectionLabel } from '../../../core/utils/collection-entry';
+import { railjackKey } from '../../../core/utils/railjack-key';
+import { arcaneKey } from '../../../core/utils/section-progress';
 import {
   Component, inject, signal, computed, ChangeDetectionStrategy,
   ElementRef, viewChild, effect
@@ -89,6 +94,7 @@ function buildItemIndex(data: TrackerData | undefined, settings: TrackerSettings
 
     // Mastery: one entry per variant
     for (const name of itemNames) {
+      if (items.find(item => item.name === name)?.mastery === false) continue;
       out.push({ type: 'item', label: name, sublabel: `${sublabel} · Mastery`, key: `gear:${name}:mastery`, route: '/gear' });
     }
     // Upgrade columns: one entry per family (keyed on base name, matching gear component)
@@ -114,12 +120,12 @@ function buildItemIndex(data: TrackerData | undefined, settings: TrackerSettings
 
   for (const [group, items] of Object.entries(data.arcanes ?? {})) {
     for (const name of items) {
-      out.push({ type: 'item', label: name, sublabel: `Arcanes — ${group}`, key: 'arcane:' + name, route: '/arcanes' });
+      out.push({ type: 'item', label: name, sublabel: `Arcanes — ${group}`, key: arcaneKey(group, name, 'owned'), route: '/arcanes' });
     }
   }
 
   for (const mod of data.mods ?? []) {
-    out.push({ type: 'item', label: mod.name, sublabel: `Mods — ${mod.category}`, key: 'mod:' + mod.name, route: '/mods' });
+    out.push({ type: 'item', label: mod.name, sublabel: `Mods — ${mod.category}`, key: `mod:${mod.name}:${settings?.mod.hoarder ? 'r0' : 'owned'}`, route: '/mods' });
   }
 
   for (const entry of data.subsume ?? []) {
@@ -130,13 +136,13 @@ function buildItemIndex(data: TrackerData | undefined, settings: TrackerSettings
     out.push({ type: 'item', label: name, sublabel: 'Railjack — Intrinsics', key: 'rj:intr:' + name, route: '/railjack' });
   }
   for (const c of data.railjack?.components ?? []) {
-    const label = `${c.house} ${c.component} (${c.bonus})`;
-    out.push({ type: 'item', label, sublabel: 'Railjack — Components', key: `rj:comp:${c.house}:${c.component}:${c.bonus}`, route: '/railjack' });
+    const label = `${c.house} ${c.component}` + (c.bonus ? ` (${c.bonus})` : '');
+    out.push({ type: 'item', label, sublabel: 'Railjack — Components', key: railjackKey(c, settings?.railjack.partHoarder ?? false), route: '/railjack' });
   }
 
   for (const [tier, items] of Object.entries(data.relics ?? {})) {
     for (const name of items) {
-      out.push({ type: 'item', label: name, sublabel: `Relics — ${tier}`, key: 'relic:' + name, route: '/relics' });
+      out.push({ type: 'item', label: `${tier} ${name}`, sublabel: `Relics — ${tier}`, key: relicKey(tier, name), route: '/relics' });
     }
   }
 
@@ -155,7 +161,8 @@ function buildItemIndex(data: TrackerData | undefined, settings: TrackerSettings
   }
 
   for (const [section, groups] of Object.entries(data.cosmetics ?? {})) {
-    for (const items of Object.values(groups)) {
+    for (const [sub, items] of Object.entries(groups)) {
+      if (!collectionGroupReleased(sub)) continue;
       for (const name of items) {
         out.push({ type: 'item', label: name, sublabel: `Cosmetics — ${section}`, key: 'cos:' + name, route: '/cosmetics' });
       }
@@ -163,14 +170,15 @@ function buildItemIndex(data: TrackerData | undefined, settings: TrackerSettings
   }
 
   for (const [section, items] of Object.entries(data.collectable ?? {})) {
+    if (!collectionGroupReleased(section)) continue;
     for (const name of items) {
       out.push({ type: 'item', label: name, sublabel: `Collectable — ${section}`, key: 'col:' + name, route: '/collectable' });
     }
   }
 
   for (const [section, items] of Object.entries(data.decorations ?? {})) {
-    for (const name of items) {
-      out.push({ type: 'item', label: name, sublabel: `Decorations — ${section}`, key: 'dec:' + name, route: '/decorations' });
+    for (const entry of items) {
+      out.push({ type: 'item', label: collectionLabel(entry), sublabel: `Decorations — ${section}`, key: 'dec:' + collectionId(entry), route: '/decorations' });
     }
   }
 

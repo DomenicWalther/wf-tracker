@@ -149,7 +149,7 @@ import { SECTIONS, HonoriaSection } from '../../core/config/honoria-data';
 
     .item-row:last-child { border-bottom: none; }
     .item-row:hover { background: var(--color-surface2); }
-    .item-row.item-done { opacity: 0.45; }
+    .item-row.item-done { color: var(--color-text-muted); }
 
     .item-label {
       display: flex;
@@ -184,7 +184,6 @@ import { SECTIONS, HonoriaSection } from '../../core/config/honoria-data';
     .item-location {
       font-size: 11px;
       color: var(--color-text-muted);
-      opacity: 0.8;
     }
   `],
 })

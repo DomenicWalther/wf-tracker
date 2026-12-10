@@ -154,7 +154,7 @@ const TRACKABLE_ITEMS: NavItem[] = [
           type="button"
           class="search-hint-btn"
           (click)="palette.open()"
-          aria-label="Open command palette"
+          aria-label="Search… Ctrl K — Open command palette"
           title="Open command palette"
         >
           <lucide-icon [img]="searchIcon" [size]="14" [strokeWidth]="1.75" aria-hidden="true"></lucide-icon>

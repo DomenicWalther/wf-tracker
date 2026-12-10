@@ -1549,7 +1549,28 @@
     "Lullaby of the Manifold",
     "Angels Requiem",
     "Final Ascent",
-    "Lua's Prey Login Music"
+    "Lua's Prey Login Music",
+    "Celestial Clash",
+    "Scared Light",
+    "Yareli Prime Theme \"Waverider\"",
+    "A Byte-Sized Adventure",
+    "What Fables Are Made Of",
+    "Running Late",
+    "Neote's Dance",
+    "Ice Speaker",
+    "Devourer",
+    "Iron Hand",
+    "Dream",
+    "Two Bullets in the Chamber",
+    "View From the Top",
+    "Lullaby of the Hunra",
+    "Jokers Wild",
+    "Nobody",
+    "Lifeline",
+    "The Charm",
+    "Hypnotic Minds",
+    "The Hunt",
+    "Sump"
   ],
   "FRAME FIGHTER": [
     "Ash",
@@ -1609,6 +1630,10 @@
     "Nova",
     "Styanax",
     "Voruna",
-    "Temple"
+    "Temple",
+    "Sirius & Orion",
+    "Mesa Heirloom",
+    "Narin",
+    "Brysko"
   ]
 }

@@ -368,7 +368,9 @@
       ],
       "sharedColumns": [
         "shards",
-        "tau"
+        "tau",
+        "mastery",
+        "lens"
       ]
     },
     {
@@ -473,6 +475,22 @@
     },
     {
       "name": "Zephyr Prime",
+      "isFounderOnly": false
+    },
+    {
+      "name": "Narin",
+      "isFounderOnly": false
+    },
+    {
+      "name": "Citrine Prime",
+      "isFounderOnly": false
+    },
+    {
+      "name": "Brysko",
+      "isFounderOnly": false
+    },
+    {
+      "name": "Kullervo Prime",
       "isFounderOnly": false
     }
   ],
@@ -680,7 +698,7 @@
       "isFounderOnly": false
     },
     {
-      "name": "EEV-5 Jupiter",
+      "name": "EFV-5 Jupiter",
       "isFounderOnly": false
     },
     {
@@ -1238,6 +1256,30 @@
     },
     {
       "name": "Zhuge Prime",
+      "isFounderOnly": false
+    },
+    {
+      "name": "Haalvu",
+      "isFounderOnly": false
+    },
+    {
+      "name": "Nunchasa",
+      "isFounderOnly": false
+    },
+    {
+      "name": "Steflos Prime",
+      "isFounderOnly": false
+    },
+    {
+      "name": "Vondar",
+      "isFounderOnly": false
+    },
+    {
+      "name": "Rauta Prime",
+      "isFounderOnly": false
+    },
+    {
+      "name": "Purgator 1",
       "isFounderOnly": false
     }
   ],
@@ -1834,6 +1876,10 @@
     },
     {
       "name": "Zymos",
+      "isFounderOnly": false
+    },
+    {
+      "name": "Aksondol",
       "isFounderOnly": false
     }
   ],
@@ -2880,6 +2926,30 @@
     {
       "name": "Zenistar",
       "isFounderOnly": false
+    },
+    {
+      "name": "Pride",
+      "isFounderOnly": false
+    },
+    {
+      "name": "Wrath",
+      "isFounderOnly": false
+    },
+    {
+      "name": "Corufell Prime",
+      "isFounderOnly": false
+    },
+    {
+      "name": "Dabormu",
+      "isFounderOnly": false
+    },
+    {
+      "name": "Rain & Shine",
+      "isFounderOnly": false
+    },
+    {
+      "name": "Vitrica Prime",
+      "isFounderOnly": false
     }
   ],
   "companions": [
@@ -3194,6 +3264,16 @@
     {
       "name": "Venari Prime Claws",
       "isFounderOnly": false
+    },
+    {
+      "name": "Laika",
+      "isFounderOnly": false,
+      "mastery": false
+    },
+    {
+      "name": "Stena-Zix",
+      "isFounderOnly": false,
+      "mastery": false
     }
   ],
   "archwings": [
@@ -3260,7 +3340,7 @@
       "isFounderOnly": false
     },
     {
-      "name": "Balefire Charge",
+      "name": "Balefire Charger",
       "isFounderOnly": false
     },
     {
@@ -3360,11 +3440,11 @@
       "isFounderOnly": false
     },
     {
-      "name": "LandSlide",
+      "name": "Landslide Fists",
       "isFounderOnly": false
     },
     {
-      "name": "Landslide Prime",
+      "name": "Landslide Fists Prime",
       "isFounderOnly": false
     },
     {
@@ -3430,6 +3510,11 @@
     {
       "name": "Plexus",
       "isFounderOnly": false
+    },
+    {
+      "name": "Corecracker",
+      "isFounderOnly": false,
+      "mastery": false
     }
   ],
   "archGuns": [
