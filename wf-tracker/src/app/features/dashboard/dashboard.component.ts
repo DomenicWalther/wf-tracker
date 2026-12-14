@@ -5,6 +5,7 @@ import { TrackerService } from '../../core/services/tracker.service';
 import { DataService } from '../../core/services/data.service';
 import { HonoriaService } from '../../core/services/honoria.service';
 import { TrackerData, SectionToggles } from '../../core/models/tracker.models';
+import { compareLabels } from '../../core/utils/display-order';
 import { WorldStatePanelComponent } from '../../shared/components/world-state-panel/world-state-panel.component';
 
 type LucideIconData = (typeof icons)[keyof typeof icons];
@@ -381,7 +382,7 @@ export class DashboardComponent {
     const toggles = this.tracker.sectionToggles();
     const p = (key: keyof SectionToggles) => this.tracker.sectionProgress(key);
 
-    return [
+    const cards: SectionCard[] = [
       { key: 'honoria',    label: 'Honoria',       route: '/honoria',      icon: Award,         enabled: toggles.honoria,     ...p('honoria') },
       { key: 'accolade',   label: 'Accolade',      route: '/accolade',     icon: Trophy,        enabled: toggles.accolade,    ...this.calcAccoladeProgress(d) },
       { key: 'quests',     label: 'Quests',        route: '/quests',       icon: ScrollText,    enabled: toggles.quests,      ...p('quests') },
@@ -403,7 +404,8 @@ export class DashboardComponent {
       { key: 'market',     label: 'Market',        route: '/market',       icon: ShoppingBag,   enabled: toggles.market,      ...p('market') },
       { key: 'extra',      label: 'Extra',         route: '/extra',        icon: Boxes,         enabled: toggles.extra,       ...p('extra') },
       { key: 'modularGear',label: 'Modular Gear',  route: '/modular-gear', icon: ComponentIcon, enabled: toggles.modularGear, ...p('modularGear') },
-    ] as SectionCard[];
+    ];
+    return cards.sort(compareLabels);
   });
 
   readonly whatNext = computed<WhatsNextItem[]>(() => {
@@ -429,7 +431,7 @@ export class DashboardComponent {
       items.push({ label: name, section: meta.label, pct: (counts.completed / counts.total) * 100, route: meta.route });
     }
     items.sort((a, b) => b.pct - a.pct);
-    return items.slice(0, 5);
+    return items.slice(0, 5).sort(compareLabels);
   });
 
   readonly overallPct = computed(() => {

@@ -9,6 +9,7 @@ import { CollapsibleSectionComponent } from '../../shared/components/collapsible
 import { ProgressBarComponent } from '../../shared/components/progress-bar/progress-bar.component';
 import { TrackerTableComponent, TrackerColumn, TrackerRow } from '../../shared/components/tracker-table/tracker-table.component';
 import { createToggleSet } from '../../core/utils/toggle-set';
+import { compareLabels, compareText } from '../../core/utils/display-order';
 
 const INCARNON_COLUMNS: TrackerColumn[] = [
   { key: 'earned', label: 'Adapter Earned' },
@@ -161,7 +162,7 @@ export class IncarnonComponent {
       } else {
         byWeek.get(label)!.push({
           name: entry.name,
-          subtitle: entry.weapons.length > 1 ? entry.weapons.join(' · ') : undefined,
+          subtitle: entry.weapons.length > 1 ? [...entry.weapons].sort(compareText).join(' · ') : undefined,
         });
       }
     }
@@ -175,7 +176,7 @@ export class IncarnonComponent {
         if (this.checkedFn(row.name, 'maxed')) completed++;
       }
       return { label, rows, total, completed };
-    });
+    }).sort(compareLabels);
   });
 
   readonly weeks = computed<IncWeek[]>(() => {

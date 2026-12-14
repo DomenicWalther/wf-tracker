@@ -18,6 +18,7 @@ import { TrackerData, TrackerSettings, GearSettings } from '../../../core/models
 import { ALL_GEAR_COLUMNS, GEAR_SECTION_COLUMNS } from '../../../core/config/gear-columns';
 import { buildGearFamilies, gearFamilyId } from '../../../core/utils/gear-variants';
 import { fuzzyScore } from '../../../core/utils/fuzzy-match';
+import { compareLabels } from '../../../core/utils/display-order';
 
 type EntryType = 'item' | 'nav' | 'action';
 
@@ -64,6 +65,8 @@ const NAV_ENTRIES: IndexEntry[] = [
 const ACTION_ENTRIES: IndexEntry[] = [
   { type: 'action', label: 'Export data', sublabel: 'Download backup JSON', actionId: 'export' },
 ];
+
+const COMMANDS = [...NAV_ENTRIES, ...ACTION_ENTRIES].sort(compareLabels);
 
 function buildItemIndex(data: TrackerData | undefined, settings: TrackerSettings | undefined): IndexEntry[] {
   if (!data) return [];
@@ -491,7 +494,7 @@ export class CommandPaletteComponent {
     });
 
     if (!q && !uncheckedOnly) {
-      return [...NAV_ENTRIES, ...ACTION_ENTRIES].map(toResult);
+      return COMMANDS.map(toResult);
     }
 
     const itemResults: (ResultEntry & { score: number })[] = [];
@@ -502,11 +505,11 @@ export class CommandPaletteComponent {
         itemResults.push({ ...toResult(entry), score });
       }
     }
-    itemResults.sort((a, b) => b.score - a.score);
+    itemResults.sort((a, b) => b.score - a.score || compareLabels(a, b));
 
     const metaResults: ResultEntry[] = uncheckedOnly
       ? []
-      : [...NAV_ENTRIES, ...ACTION_ENTRIES]
+      : COMMANDS
           .filter(e => !ql || fuzzyScore(e.label + ' ' + e.sublabel, ql) > 0)
           .map(toResult);
 

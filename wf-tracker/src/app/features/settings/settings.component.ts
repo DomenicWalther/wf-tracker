@@ -2,6 +2,7 @@ import { Component, inject, signal, computed, ChangeDetectionStrategy, OnDestroy
 import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
 import { FormControl, FormGroup, ReactiveFormsModule } from '@angular/forms';
 import { TrackerService } from '../../core/services/tracker.service';
+import { compareLabels, compareText } from '../../core/utils/display-order';
 import { TrackerSettings, SectionToggles, PinnedWidget } from '../../core/models/tracker.models';
 import { SectionHeaderComponent } from '../../shared/components/section-header/section-header.component';
 
@@ -511,7 +512,7 @@ export class SettingsComponent implements OnDestroy {
     { key: 'railjack' as const, label: 'Railjack' },
     { key: 'relics' as const, label: 'Relics' },
     { key: 'subsume' as const, label: 'Subsume' },
-  ];
+  ].sort(compareLabels);
 
   readonly gearOptions = [
     { key: 'reactor' as const, label: 'Reactor / Catalyst', desc: 'Track potato on all gear' },
@@ -525,7 +526,7 @@ export class SettingsComponent implements OnDestroy {
     { key: 'stanceForma' as const, label: 'Stance Forma', desc: 'Stance forma on all melee' },
     { key: 'ampArcaneAdapter' as const, label: 'Amp Arcane Adapter', desc: 'Arcane adapter on all amps' },
     { key: 'lens' as const, label: 'Max Lens', desc: 'Best focus lens on all gear' },
-  ];
+  ].sort(compareLabels);
 
   readonly cosmeticsOptions = [
     { key: 'prime' as const, label: 'Prime Access', desc: 'Accessories from PA packs' },
@@ -536,7 +537,7 @@ export class SettingsComponent implements OnDestroy {
     { key: 'old' as const, label: 'Old Items', desc: 'Items no longer obtainable' },
     { key: 'extra' as const, label: 'Extra (Tennocon etc)', desc: 'Very rare and special items' },
     { key: 'founder' as const, label: 'Founder Items', desc: 'Founder-exclusive cosmetics' },
-  ];
+  ].sort(compareLabels);
 
   readonly collectableOptions = [
     { key: 'eventLocked' as const, label: 'Event Locked', desc: 'Event-limited collectables' },
@@ -544,14 +545,14 @@ export class SettingsComponent implements OnDestroy {
     { key: 'prime' as const, label: 'Prime Collectables', desc: 'Primed collectables' },
     { key: 'consoleExclusive' as const, label: 'Console Exclusives', desc: 'Console-only collectables' },
     { key: 'extra' as const, label: 'Extra', desc: 'Heavily restricted items' },
-  ];
+  ].sort(compareLabels);
 
-  readonly pinnedWidgetOptions: { id: PinnedWidget; label: string; desc: string }[] = [
-    { id: 'world-state',    label: 'World State',    desc: 'Open-world cycle timers (Cetus, Orb Vallis, etc.)' },
-    { id: 'task-checklist', label: 'Task Checklist', desc: 'Scrollable list of incomplete daily and weekly tasks' },
-  ];
+  readonly pinnedWidgetOptions = [
+    { id: 'world-state' as const,    label: 'World State',    desc: 'Open-world cycle timers (Cetus, Orb Vallis, etc.)' },
+    { id: 'task-checklist' as const, label: 'Task Checklist', desc: 'Scrollable list of incomplete daily and weekly tasks' },
+  ].sort(compareLabels);
 
-  readonly allCycles = ['Cetus', 'Orb Vallis', 'Cambion Drift', 'Earth'];
+  readonly allCycles = ['Cetus', 'Orb Vallis', 'Cambion Drift', 'Earth'].sort(compareText);
 
   readonly decorationsOptions = [
     { key: 'primeAccess' as const, label: 'Prime Access', desc: 'PA pack decorations' },
@@ -560,7 +561,7 @@ export class SettingsComponent implements OnDestroy {
     { key: 'old' as const, label: 'Old', desc: 'Decorations lost to time' },
     { key: 'extra' as const, label: 'Extra (Tennocon)', desc: 'Tennocon and special decorations' },
     { key: 'founder' as const, label: 'Founder', desc: 'Founder-exclusive decorations' },
-  ];
+  ].sort(compareLabels);
 
   constructor() {
     this.settingsForm.valueChanges.pipe(takeUntilDestroyed()).subscribe(() => {

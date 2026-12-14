@@ -2,6 +2,7 @@ import { relicKeyFromLabel as relicKey } from '../../core/utils/relic-key';
 import { Component, inject, computed, effect, ChangeDetectionStrategy } from '@angular/core';
 import { TrackerService } from '../../core/services/tracker.service';
 import { DataService } from '../../core/services/data.service';
+import { compareNames } from '../../core/utils/display-order';
 import { SectionHeaderComponent } from '../../shared/components/section-header/section-header.component';
 import { CollapsibleSectionComponent } from '../../shared/components/collapsible-section/collapsible-section.component';
 import { TrackerTableComponent, TrackerColumn, TrackerRow } from '../../shared/components/tracker-table/tracker-table.component';
@@ -77,7 +78,7 @@ export class RelicsComponent {
       name: tier,
       columns,
       rows: (items as string[]).map((name): TrackerRow => ({ name: `${tier} ${name}` })),
-    }));
+    })).sort(compareNames);
   });
 
   readonly progress = computed(() => this.tracker.sectionProgress('relics'));

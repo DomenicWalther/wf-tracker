@@ -1,3 +1,4 @@
+import { compareNames } from '../../../core/utils/display-order';
 import { Component, input, output, signal, computed, inject, ChangeDetectionStrategy, OnDestroy, WritableSignal } from '@angular/core';
 import { TrackerService } from '../../../core/services/tracker.service';
 
@@ -480,8 +481,10 @@ export class TrackerTableComponent implements OnDestroy {
   readonly pendingColCount = signal(0);
   private pendingTimer: ReturnType<typeof setTimeout> | null = null;
 
+  private readonly sortedRows = computed(() => [...this.rows()].sort(compareNames));
+
   readonly displayRows = computed(() => {
-    let rows = this.rows();
+    let rows = this.sortedRows();
     if (this.sortIncompleteFirst()) {
       const incomplete: TrackerRow[] = [];
       const complete: TrackerRow[] = [];
@@ -510,7 +513,7 @@ export class TrackerTableComponent implements OnDestroy {
       }
       groupMap.get(name)!.rows.push(row);
     }
-    return groups;
+    return groups.sort(compareNames);
   });
 
   isGroupCollapsed(groupName: string): boolean {

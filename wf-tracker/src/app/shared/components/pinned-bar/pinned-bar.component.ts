@@ -1,7 +1,7 @@
 import { Component, ChangeDetectionStrategy, inject, computed, signal } from '@angular/core';
 import { RouterLink } from '@angular/router';
 import { TrackerService } from '../../../core/services/tracker.service';
-import { TaskChecklistService, SECTIONS, PinnedEntry, PinnedTaskGroup } from '../../../core/services/task-checklist.service';
+import { TaskChecklistService, PinnedEntry, PinnedTaskGroup } from '../../../core/services/task-checklist.service';
 import { WorldStatePanelComponent } from '../world-state-panel/world-state-panel.component';
 
 type ChecklistTab = 'daily' | 'weekly' | 'other';
@@ -320,8 +320,8 @@ export class PinnedBarComponent {
 
   readonly tabs: { id: ChecklistTab; label: string }[] = [
     { id: 'daily',   label: 'Daily'   },
-    { id: 'weekly',  label: 'Weekly'  },
     { id: 'other',   label: 'Other'   },
+    { id: 'weekly',  label: 'Weekly'  },
   ];
 
   private readonly allEntries = computed(() => {

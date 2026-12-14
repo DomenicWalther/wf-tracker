@@ -2,6 +2,7 @@ import { Component, inject, ChangeDetectionStrategy } from '@angular/core';
 import { SectionHeaderComponent } from '../../shared/components/section-header/section-header.component';
 import { HonoriaService } from '../../core/services/honoria.service';
 import { SECTIONS, HonoriaSection } from '../../core/config/honoria-data';
+import { compareNames, compareText } from '../../core/utils/display-order';
 
 @Component({
   selector: 'app-honoria',
@@ -189,7 +190,10 @@ import { SECTIONS, HonoriaSection } from '../../core/config/honoria-data';
 })
 export class HonoriaComponent {
   readonly svc = inject(HonoriaService);
-  readonly sections = SECTIONS;
+  readonly sections = SECTIONS.map(section => ({
+    ...section,
+    items: [...section.items].sort(compareNames),
+  })).sort((a, b) => compareText(a.title, b.title));
 
   sectionPct(section: HonoriaSection): number {
     return section.items.length > 0

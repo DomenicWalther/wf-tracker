@@ -3,6 +3,7 @@ import { RouterLink, RouterLinkActive } from '@angular/router';
 import { LucideAngularModule, icons } from 'lucide-angular';
 import { TrackerService } from '../../../core/services/tracker.service';
 import { PaletteService } from '../../../core/services/palette.service';
+import { compareLabels } from '../../../core/utils/display-order';
 
 type LucideIconData = (typeof icons)[keyof typeof icons];
 
@@ -25,7 +26,7 @@ const OVERVIEW_ITEMS: NavItem[] = [
   { label: 'Task Checklist', route: '/task-checklist', icon: ListChecks },
   { label: 'Settings',       route: '/settings',       icon: Settings },
   { label: 'Goals',          route: '/goals',          icon: Target },
-];
+].sort(compareLabels);
 
 const INFO_ITEMS: NavItem[] = [
   { label: 'Version Log', route: '/version-log', icon: History },
@@ -54,6 +55,7 @@ const TRACKABLE_ITEMS: NavItem[] = [
   { label: 'Relics',       route: '/relics',        icon: Gem,           section: 'relics' },
   { label: 'Subsume',      route: '/subsume',       icon: FlaskConical,  section: 'subsume' },
 ];
+TRACKABLE_ITEMS.sort(compareLabels);
 
 @Component({
   selector: 'app-sidebar',

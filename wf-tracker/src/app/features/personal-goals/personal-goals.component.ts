@@ -1,6 +1,7 @@
 import { Component, inject, computed, ChangeDetectionStrategy } from '@angular/core';
 import { FormControl, FormGroup, ReactiveFormsModule } from '@angular/forms';
 import { TrackerService } from '../../core/services/tracker.service';
+import { compareText } from '../../core/utils/display-order';
 import { PersonalGoal } from '../../core/models/tracker.models';
 import { SectionHeaderComponent } from '../../shared/components/section-header/section-header.component';
 
@@ -191,7 +192,9 @@ export class PersonalGoalsComponent {
     target: new FormControl(10, { nonNullable: true }),
   });
 
-  readonly goals = this.tracker.personalGoals;
+  readonly goals = computed(() =>
+    [...this.tracker.personalGoals()].sort((a, b) => compareText(a.goal, b.goal))
+  );
   readonly numberGoals = computed(() => this.goals().filter(g => g.type === 'number'));
   readonly checkboxGoals = computed(() => this.goals().filter(g => g.type === 'checkbox'));
 

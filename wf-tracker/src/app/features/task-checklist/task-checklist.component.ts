@@ -1,6 +1,6 @@
 import { Component, computed, signal, ChangeDetectionStrategy, inject } from '@angular/core';
 import { SectionHeaderComponent } from '../../shared/components/section-header/section-header.component';
-import { TaskChecklistService, SECTIONS, TaskSection, Task } from '../../core/services/task-checklist.service';
+import { TaskChecklistService, DISPLAY_SECTIONS, TaskSection, Task } from '../../core/services/task-checklist.service';
 
 @Component({
   selector: 'app-task-checklist',
@@ -493,13 +493,13 @@ import { TaskChecklistService, SECTIONS, TaskSection, Task } from '../../core/se
 })
 export class TaskChecklistComponent {
   readonly svc = inject(TaskChecklistService);
-  readonly sections = SECTIONS;
+  readonly sections = DISPLAY_SECTIONS;
 
   readonly totalVisible = computed(() =>
-    SECTIONS.reduce((sum, sec) => sum + this.svc.sectionTotal(sec), 0)
+    this.sections.reduce((sum, sec) => sum + this.svc.sectionTotal(sec), 0)
   );
   readonly totalCompleted = computed(() =>
-    SECTIONS.reduce((sum, sec) => sum + this.svc.sectionCompleted(sec), 0)
+    this.sections.reduce((sum, sec) => sum + this.svc.sectionCompleted(sec), 0)
   );
 
   private readonly NOTES_KEY = 'wft_quick_notes';

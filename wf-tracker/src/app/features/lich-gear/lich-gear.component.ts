@@ -3,6 +3,7 @@ import { toSignal } from '@angular/core/rxjs-interop';
 import { FormControl, ReactiveFormsModule } from '@angular/forms';
 import { TrackerService } from '../../core/services/tracker.service';
 import { DataService } from '../../core/services/data.service';
+import { compareNames } from '../../core/utils/display-order';
 import { SectionHeaderComponent } from '../../shared/components/section-header/section-header.component';
 import { CollapsibleSectionComponent } from '../../shared/components/collapsible-section/collapsible-section.component';
 import { ProgressBarComponent } from '../../shared/components/progress-bar/progress-bar.component';
@@ -113,7 +114,7 @@ export class LichGearComponent {
       name: titleCase(key),
       items,
       isEphemera: key.includes('ephemera'),
-    }));
+    })).sort(compareNames);
   });
 
   readonly filteredGroups = computed(() => {

@@ -3,6 +3,7 @@ import { toSignal } from '@angular/core/rxjs-interop';
 import { FormControl, ReactiveFormsModule } from '@angular/forms';
 import { TrackerService } from '../../core/services/tracker.service';
 import { DataService } from '../../core/services/data.service';
+import { compareNames } from '../../core/utils/display-order';
 import { SectionHeaderComponent } from '../../shared/components/section-header/section-header.component';
 import { CollapsibleSectionComponent } from '../../shared/components/collapsible-section/collapsible-section.component';
 import { TrackerTableComponent, TrackerColumn, TrackerRow } from '../../shared/components/tracker-table/tracker-table.component';
@@ -138,7 +139,7 @@ export class ModsComponent {
         maxRankMap,
       });
     }
-    return groups;
+    return groups.sort(compareNames);
   });
 
   readonly filteredGroups = computed<ModGroup[]>(() => {

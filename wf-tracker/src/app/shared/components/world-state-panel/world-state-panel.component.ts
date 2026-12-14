@@ -9,6 +9,7 @@ import {
   OnDestroy,
 } from '@angular/core';
 import { WorldStateService, CycleState } from '../../../core/services/world-state.service';
+import { compareLabels } from '../../../core/utils/display-order';
 
 interface CycleDisplay {
   label: string;
@@ -256,7 +257,8 @@ export class WorldStatePanelComponent implements OnInit, OnDestroy {
     return defs
       .filter((d): d is [string, CycleState, Record<string, [string, string]>] => !!d[1] && !!d[1].expiry && !!d[1].activation)
       .filter(([label]) => !hidden.includes(label))
-      .map(([label, cycle, map]) => this.buildCycle(label, cycle, now, map));
+      .map(([label, cycle, map]) => this.buildCycle(label, cycle, now, map))
+      .sort(compareLabels);
   });
 
   private buildCycle(

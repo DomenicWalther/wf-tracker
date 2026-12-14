@@ -1,3 +1,4 @@
+import { compareLabels, compareNames } from '../../../core/utils/display-order';
 import { Component, input, output, signal, computed, effect, inject, afterNextRender, ChangeDetectionStrategy } from '@angular/core';
 import { toSignal } from '@angular/core/rxjs-interop';
 import { FormControl, ReactiveFormsModule } from '@angular/forms';
@@ -197,8 +198,15 @@ export class ChecklistComponent {
   protected readonly searchQuery = toSignal(this.searchControl.valueChanges, { initialValue: '' });
   private openGroups = signal<Set<string>>(new Set());
 
+  private readonly sortedGroups = computed(() =>
+    this.groups().map(group => ({
+      ...group,
+      items: [...group.items].sort(compareLabels),
+    })).sort(compareNames)
+  );
+
   readonly filteredGroups = computed(() => {
-    const groups = this.groups();
+    const groups = this.sortedGroups();
     const q = this.searchQuery().toLowerCase();
     return groups.map(g => ({
       ...g,
@@ -211,7 +219,7 @@ export class ChecklistComponent {
 
   constructor() {
     effect(() => {
-      const groups = this.groups();
+      const groups = this.sortedGroups();
       if (groups.length > 0 && this.openGroups().size === 0) {
         this.openGroups.set(new Set([groups[0].name]));
       }

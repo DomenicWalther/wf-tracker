@@ -1,4 +1,5 @@
 import { addContentTasks } from '../config/content-tasks';
+import { compareLabels, compareText } from '../utils/display-order';
 import { Injectable, signal, computed, OnDestroy } from '@angular/core';
 
 // ─── Types ────────────────────────────────────────────────────────────────────
@@ -145,6 +146,14 @@ export const SECTIONS: TaskSection[] = [
 ];
 
 addContentTasks(SECTIONS);
+
+export const DISPLAY_SECTIONS = SECTIONS.map(section => ({
+  ...section,
+  tasks: section.tasks.map(task => ({
+    ...task,
+    subtasks: task.subtasks && [...task.subtasks].sort(compareLabels),
+  })).sort(compareLabels),
+})).sort((a, b) => compareText(a.title, b.title));
 
 // ─── Date helpers ─────────────────────────────────────────────────────────────
 
@@ -335,7 +344,7 @@ export class TaskChecklistService {
         t.subtasks.filter(s => hidden.includes(s.id)).forEach(s => result.push({ id: s.id, label: s.label }));
       }
     }
-    return result;
+    return result.sort(compareLabels);
   }
 
   isCollapsed(id: string): boolean {
@@ -365,7 +374,7 @@ export class TaskChecklistService {
   /** Returns tasks for a section as PinnedEntry[], preserving parent groups. */
   pinnedEntries(sectionId: string): PinnedEntry[] {
     const { checked, hidden } = this.st();
-    const section = SECTIONS.find(s => s.id === sectionId);
+    const section = DISPLAY_SECTIONS.find(s => s.id === sectionId);
     if (!section) return [];
     const result: PinnedEntry[] = [];
 

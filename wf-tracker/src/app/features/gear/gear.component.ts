@@ -4,6 +4,7 @@ import { FormControl, ReactiveFormsModule } from '@angular/forms';
 import { TrackerService } from '../../core/services/tracker.service';
 import { DataService } from '../../core/services/data.service';
 import { GearItem } from '../../core/models/tracker.models';
+import { compareLabels } from '../../core/utils/display-order';
 import { SectionHeaderComponent } from '../../shared/components/section-header/section-header.component';
 import { CollapsibleSectionComponent } from '../../shared/components/collapsible-section/collapsible-section.component';
 import { ProgressBarComponent } from '../../shared/components/progress-bar/progress-bar.component';
@@ -98,7 +99,7 @@ export class GearComponent {
       { key: 'archMelee',   label: 'Archmelee',         items: d.gear['archMelee']   ?? [] },
       { key: 'amps',        label: 'Amps',              items: d.gear['amps']        ?? [] },
       { key: 'extras',      label: 'Extra Gear',        items: d.gear['extras']      ?? [] },
-    ];
+    ].sort(compareLabels);
   });
 
   readonly progress = computed(() => {
